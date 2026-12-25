@@ -1,0 +1,204 @@
+id: latarnia
+name: Bitowa Latarnia
+about: wymyślone studio programistyczne, praca zdalna, 45 osób
+contact: kadry@bitowa-latarnia.example.com
+entries:
+  - id: latarnia-wyplata
+    overrides: wyplata-termin
+    title: Termin wypłaty
+    scope: dzień wypłaty w firmie i co, gdy wypada w dzień wolny
+    answer: >-
+      Pensja przychodzi 28. dnia miesiąca, za ten sam miesiąc, a w grudniu już 20. dnia. Jeśli ten dzień jest
+      wolny od pracy, przelew wysyłamy w ostatni dzień roboczy przed nim.
+    questions:
+      - Którego dnia miesiąca przychodzi pensja w naszej firmie?
+      - Kiedy jest wypłata w grudniu?
+
+  - id: latarnia-praca-zdalna
+    overrides: praca-zdalna-zasady
+    title: Praca zdalna w firmie
+    scope: ile dni z domu, dni w biurze, praca z zagranicy
+    answer: >-
+      Możesz pracować zdalnie przez cały tydzień, z miejsca w Polsce, które uzgodnisz z firmą. Wszyscy
+      spotykamy się w biurze w pierwszy wtorek miesiąca. Praca z zagranicy jest możliwa do 20 dni w
+      roku; wniosek złóż 14 dni wcześniej.
+    questions:
+      - Ile dni w tygodniu można u nas pracować z domu?
+      - Czy mogę pracować zdalnie z zagranicy?
+      - Kiedy trzeba być w biurze?
+
+  - id: latarnia-koszty-zdalnej
+    overrides: praca-zdalna-koszty
+    title: Ryczałt i sprzęt do pracy zdalnej
+    scope: kwota ryczałtu za pracę z domu, co daje firma
+    answer: >-
+      Za pracę zdalną dostajesz 90 zł ryczałtu miesięcznie, razem z wypłatą i bez podatku. Firma daje laptop,
+      monitor i słuchawki, a na fotel lub biurko dopłaca jednorazowo 800 zł.
+    questions:
+      - Jaki ryczałt za pracę zdalną płaci nasza firma?
+      - Czy dostanę dopłatę do biurka lub fotela?
+
+  - id: latarnia-nieobecnosc
+    overrides: nieobecnosc-zgloszenie
+    title: Zgłoszenie nieobecności
+    scope: komu i do której godziny napisać, że się nie pracuje
+    answer: >-
+      Napisz do lidera zespołu i na kadry@bitowa-latarnia.example.com do godziny 10:00 pierwszego dnia
+      nieobecności, a gdy to niemożliwe, jak najszybciej, najpóźniej drugiego dnia. Podaj powód i
+      przewidywany czas. Zaznacz też nieobecność w kalendarzu zespołu.
+    questions:
+      - Komu napisać, że dziś nie pracuję?
+      - Do której godziny zgłosić nieobecność?
+
+  - id: latarnia-fundusz
+    overrides: zfss
+    title: Świadczenie urlopowe zamiast funduszu
+    scope: czy firma ma fundusz socjalny, dopłata do urlopu
+    answer: >-
+      Zatrudniamy mniej niż 50 osób, dlatego nie mamy funduszu socjalnego. Raz w roku wypłacamy
+      świadczenie urlopowe, 1200 zł brutto przy pełnym etacie, a przy części etatu proporcjonalnie
+      mniej. Dostaje je każdy, kto bierze urlop na co najmniej 14 kolejnych dni kalendarzowych, razem z
+      weekendami. Pieniądze przychodzą najpóźniej dzień przed urlopem.
+    questions:
+      - Czy nasza firma ma fundusz socjalny?
+      - Ile wynosi świadczenie urlopowe w naszej firmie?
+
+  - id: latarnia-okulary
+    overrides: okulary
+    title: Zwrot za okulary
+    scope: ile firma zwraca za okulary do komputera i jak to rozliczyć
+    answer: >-
+      Zwracamy do 600 zł za okulary lub soczewki do pracy przy komputerze, raz na 2 lata, a wcześniej,
+      jeśli lekarz medycyny pracy zaleci nowe. Potrzebne są jego zalecenie i faktura na Twoje nazwisko;
+      wyślij je na kadry@bitowa-latarnia.example.com.
+    questions:
+      - Ile nasza firma zwraca za okulary?
+      - Jaką fakturę za okulary przesłać?
+
+  - id: latarnia-godziny
+    title: Elastyczne godziny pracy
+    scope: o której można zaczynać i kończyć, wspólne godziny zespołu
+    answer: >-
+      Pracę zaczynasz między 7:00 a 10:30 i kończysz po 8 godzinach. Od 10:30 do 14:30 wszyscy są dostępni dla
+      zespołu. Inne stałe godziny ustal z liderem.
+    questions:
+      - O której mogę zaczynać pracę?
+      - Czy mamy elastyczne godziny pracy?
+      - W jakich godzinach muszę być dostępny?
+      - Wolę pracować od siódmej rano, czy mogę?
+      - Do której najpóźniej można zacząć dzień?
+      - Czy mogę pracować wieczorami zamiast rano?
+
+  - id: latarnia-dni-dodatkowe
+    title: Trzy dodatkowe dni wolne od firmy
+    scope: płatne dni na odpoczynek ponad urlop z Kodeksu pracy
+    answer: >-
+      Oprócz urlopu z Kodeksu pracy masz 3 dodatkowe płatne dni wolne w roku. Wpisujesz je do kalendarza bez
+      podawania powodu. Nie przechodzą na następny rok.
+    questions:
+      - Czy firma daje dodatkowe dni wolne ponad urlop?
+      - Jak wziąć dodatkowy dzień wolny od firmy?
+      - Czy dodatkowe dni wolne przechodzą na kolejny rok?
+      - Ile mamy dni na regenerację?
+      - Dodatkowy urlop jako benefit
+      - Czy za dodatkowe dni wolne firma płaci?
+
+  - id: latarnia-szkolenia
+    title: Budżet na szkolenia
+    scope: pieniądze na kursy, konferencje i książki
+    answer: >-
+      Masz 5000 zł rocznie na kursy, konferencje i książki. Wydatek do 500 zł nie wymaga zgody, większy
+      zatwierdza lider zespołu. Fakturę bierz na firmę.
+    questions:
+      - Jaki mam budżet na szkolenia?
+      - Czy firma zapłaci za kurs językowy lub techniczny?
+      - Chcę pojechać na konferencję, kto to zatwierdza?
+      - Czy mogę kupić książkę na koszt firmy?
+      - Jak rozliczyć zakup szkolenia?
+      - Ile pieniędzy na rozwój mam w roku?
+
+  - id: latarnia-medyczna
+    title: Prywatna opieka medyczna
+    scope: pakiet medyczny od firmy, dopisanie bliskich, koszt
+    answer: >-
+      Pakiet medyczny masz bezpłatnie od pierwszego dnia pracy. Partnera i dzieci możesz dopisać za 80 zł
+      miesięcznie za całą rodzinę. Formularz jest na stronie kadr, zmiany działają od następnego miesiąca.
+    questions:
+      - Czy mamy prywatną opiekę medyczną?
+      - Jak dopisać rodzinę do pakietu medycznego?
+      - Ile kosztuje pakiet medyczny?
+      - Od kiedy mogę korzystać z prywatnej przychodni?
+      - Czy firma opłaca prywatnych lekarzy?
+      - Chcę zapisać dziecko do pakietu zdrowotnego
+
+  - id: latarnia-sport
+    title: Karta sportowa
+    scope: dofinansowanie siłowni i basenu, zapis
+    answer: >-
+      Firma opłaca połowę karty sportowej, Ty płacisz 70 zł miesięcznie, potrącane z pensji za Twoją
+      pisemną zgodą. Zapisy i rezygnacje przyjmujemy do 20. dnia miesiąca, ze skutkiem od następnego.
+    questions:
+      - Czy firma dopłaca do siłowni?
+      - Ile kosztuje karta sportowa?
+      - Jak zapisać się na kartę sportową?
+      - Do kiedy mogę zrezygnować z karty na basen?
+      - Dofinansowanie zajęć sportowych
+      - Czy mamy zniżkę na fitness?
+
+  - id: latarnia-sprzet
+    title: Laptop i wymiana sprzętu
+    scope: nowy laptop, awaria, wykupienie starego sprzętu
+    answer: >-
+      Laptop wymieniamy co 3 lata, a zepsuty od razu. Awarię zgłoś na pomoc@bitowa-latarnia.example.com. Stary
+      laptop możesz wykupić za 15% ceny zakupu.
+    questions:
+      - Kiedy dostanę nowego laptopa?
+      - Zepsuł mi się służbowy komputer, gdzie to zgłosić?
+      - Czy mogę odkupić stary laptop od firmy?
+      - Potrzebuję mocniejszego sprzętu do pracy
+      - Co ile lat wymieniamy komputery?
+      - Awaria monitora służbowego
+
+  - id: latarnia-dyzur
+    title: Dyżury on-call
+    scope: tygodniowy dyżur przy systemach, stawka, jak często wypada
+    answer: >-
+      Dyżur on-call trwa tydzień: od poniedziałku do soboty między 17:00 a 20:00, a niedziela jest
+      wolna, więc zawsze zostaje Ci czas na odpoczynek. Wypada najwyżej raz na 4 tygodnie. Dostajesz za
+      niego 600 zł. Czas interwencji rozliczamy jak nadgodziny, a za interwencję w sobotę oddajemy dzień
+      wolny.
+    questions:
+      - Ile płacą za dyżur on-call?
+      - Jak często wypada mi dyżur?
+      - Czy interwencja w nocy na dyżurze to nadgodziny?
+      - Jak działa dyżur przy systemach?
+      - Czy muszę być pod telefonem w weekend?
+      - Zamiana dyżuru z innym programistą
+
+  - id: latarnia-polecenie
+    title: Nagroda za polecenie pracownika
+    scope: premia za przyprowadzenie znajomego do pracy
+    answer: >-
+      Za polecenie osoby, którą zatrudnimy, dostajesz 4000 zł brutto, wypłacane po jej trzech miesiącach pracy.
+      Wyślij jej CV na kadry@bitowa-latarnia.example.com z dopiskiem, że to polecenie.
+    questions:
+      - Czy dostanę nagrodę za polecenie znajomego?
+      - Ile wynosi premia za polecenie pracownika?
+      - Kolega chce u nas pracować, jak go zgłosić?
+      - Kiedy wypłacają bonus za polecenie?
+      - Znam kogoś na wolne stanowisko
+      - Program poleceń pracowniczych
+
+  - id: latarnia-kontakt
+    title: Kontakt do działu kadr
+    scope: jak napisać do kadr i ile czeka się na odpowiedź
+    answer: >-
+      Napisz na kadry@bitowa-latarnia.example.com, odpowiadamy w ciągu jednego dnia roboczego. W pilnej sprawie
+      użyj kanału kadr na firmowym komunikatorze.
+    questions:
+      - Jak skontaktować się z kadrami?
+      - Jaki jest adres e-mail do kadr?
+      - Do kogo zwrócić się w sprawach pracowniczych?
+      - Jak szybko kadry odpowiadają na wiadomości?
+      - Chcę porozmawiać z kimś z kadr
+      - Mam pilną sprawę do kadr

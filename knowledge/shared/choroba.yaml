@@ -1,0 +1,214 @@
+category: Choroba i wypadki
+entries:
+  - id: chorobowe-wysokosc
+    title: Ile płacą za zwolnienie lekarskie
+    scope: jaki procent pensji dostaje się na L4, 80 czy 100
+    answer: >-
+      Za czas choroby dostajesz 80% podstawy. Pełne 100% przysługuje, gdy chorujesz w ciąży, po wypadku
+      w drodze do pracy lub z pracy albo po wypadku przy pracy. Pieniądze należą się za każdy dzień
+      zwolnienia, także za weekendy i święta. Za czas, za który płaci pracodawca, przepisy firmy mogą
+      przewidywać więcej niż 80%.
+    basis: [KP art. 92, ZASILKOWA art. 11, WYPADKOWA art. 9 ust. 1]
+    questions:
+      - Ile dostanę na L4?
+      - Ile procent pensji wynosi chorobowe?
+      - Kiedy zwolnienie lekarskie jest płatne 100 procent?
+      - Czy za weekend na zwolnieniu też płacą?
+      - Ile wynosi chorobowe w ciąży?
+      - Jak bardzo spadnie mi wypłata, gdy pójdę na zwolnienie?
+      - Czy choroba jest płatna 80 procent?
+      - Wysokość wynagrodzenia za czas choroby
+
+  - id: chorobowe-kto-placi
+    title: Kto płaci chorobowe, firma czy ZUS
+    scope: pierwsze 33 dni w roku od pracodawcy, potem zasiłek; 14 dni po pięćdziesiątce
+    answer: >-
+      Przez pierwsze 33 dni choroby w roku kalendarzowym płaci pracodawca, a od 34. dnia przysługuje
+      zasiłek z ubezpieczenia. Od roku następującego po Twoich 50. urodzinach ta granica to 14 dni.
+      Zasiłek wypłaca firma, jeśli zgłasza do ubezpieczenia chorobowego ponad 20 osób, a w mniejszych
+      firmach ZUS.
+    basis: [KP art. 92, ZASILKOWA art. 61]
+    questions:
+      - Kto płaci za L4, pracodawca czy ZUS?
+      - Od którego dnia choroby płaci ZUS?
+      - Przez ile dni firma płaci za zwolnienie lekarskie?
+      - Co oznaczają 33 dni wynagrodzenia chorobowego?
+      - Mam ponad 50 lat, jak długo płaci mi pracodawca za chorobę?
+      - Kto wypłaca zasiłek chorobowy w małej firmie?
+      - Choruję już drugi miesiąc, kto mi teraz płaci?
+      - Czym różni się wynagrodzenie chorobowe od zasiłku?
+
+  - id: chorobowe-od-kiedy
+    title: Chorobowe na początku pracy
+    scope: od kiedy nowy pracownik ma płatne zwolnienie lekarskie; pierwsze 30 dni
+    answer: >-
+      W nowej pracy pieniądze za chorobę należą się po 30 dniach nieprzerwanego ubezpieczenia. Liczą się
+      też wcześniejsze okresy, jeśli przerwa nie przekroczyła 30 dni. Od pierwszego dnia mają je między
+      innymi absolwenci ubezpieczeni w ciągu 90 dni od ukończenia szkoły lub studiów, osoby z co najmniej
+      10 latami obowiązkowego ubezpieczenia i osoby po wypadku w drodze do pracy lub z pracy.
+    basis: [ZASILKOWA art. 4, KP art. 92 § 3]
+    questions:
+      - Od kiedy mam płatne L4 w nowej pracy?
+      - Zachorowałem w pierwszym tygodniu pracy, czy dostanę pieniądze?
+      - Co to jest okres wyczekiwania na chorobowe?
+      - Czy po zmianie pracy muszę czekać 30 dni na zasiłek?
+      - Właśnie skończyłem studia, czy mam prawo do chorobowego?
+      - Po ilu dniach pracy zwolnienie lekarskie jest płatne?
+      - Pracuję dopiero dwa tygodnie i jestem chory, czy mi zapłacą?
+      - Czy wcześniejsze ubezpieczenie liczy się do chorobowego?
+
+  - id: chorobowe-jak-dlugo
+    title: Jak długo można być na zwolnieniu
+    scope: limit 182 dni, 270 w ciąży, potem świadczenie rehabilitacyjne
+    answer: >-
+      Chorobowe przysługuje najwyżej przez 182 dni, a w ciąży i przy gruźlicy przez 270 dni; po
+      zakończeniu umowy co do zasady najwyżej przez 91 dni. Kolejne zwolnienia sumują się, jeśli przerwa
+      między nimi nie przekracza 60 dni. Gdy po tym czasie nadal nie możesz pracować, a leczenie rokuje
+      poprawę, możesz dostać świadczenie rehabilitacyjne: do 12 miesięcy, przez pierwsze 3 miesiące 90%
+      podstawy, potem 75%. Decyduje lekarz orzecznik ZUS.
+    basis: [ZASILKOWA art. 8, ZASILKOWA art. 9, ZASILKOWA art. 18, ZASILKOWA art. 19]
+    questions:
+      - Jak długo mogę być na L4?
+      - Co po wykorzystaniu 182 dni zwolnienia?
+      - Co to jest świadczenie rehabilitacyjne?
+      - Ile maksymalnie trwa zasiłek chorobowy?
+      - Kończy mi się okres zasiłkowy, a dalej jestem chory
+      - Czy przerwa w chorobie zeruje limit dni?
+      - Ile dni zwolnienia lekarskiego przysługuje w ciąży?
+      - Ile wynosi świadczenie po zakończeniu zasiłku chorobowego?
+
+  - id: zwolnienie-dostarczenie
+    title: Czy trzeba dostarczyć zwolnienie (e-ZLA)
+    scope: elektroniczne zwolnienie, co z nim zrobić, kiedy potrzebny jest wydruk
+    answer: >-
+      Zwolnienia zwykle nie trzeba przynosić: lekarz wystawia je elektronicznie, a pracodawca widzi je
+      w swoim profilu w ZUS najpóźniej następnego dnia. Mimo to sam zawiadom firmę o nieobecności,
+      najpóźniej drugiego dnia. Wydruk dostarczasz tylko wtedy, gdy pracodawca nie ma profilu w ZUS;
+      powinien Cię o tym uprzedzić na piśmie.
+    basis: [ZASILKOWA art. 55, ZASILKOWA art. 55a ust. 6, ZASILKOWA art. 58, NIEOBECNOSCI § 2]
+    questions:
+      - Czy muszę zanieść L4 do pracy?
+      - Jak dostarczyć zwolnienie lekarskie pracodawcy?
+      - Czy firma dostanie moje e-zwolnienie automatycznie?
+      - Lekarz wystawił mi zwolnienie, co dalej?
+      - W jakim terminie przekazać zwolnienie lekarskie?
+      - Czy potrzebny jest papierowy druk zwolnienia?
+      - Co to jest e-ZLA?
+      - Czy mam wysłać skan zwolnienia do działu kadr?
+
+  - id: zwolnienie-kontrola
+    title: Kontrola na zwolnieniu i co wolno robić
+    scope: kto może skontrolować chorego, za co traci się zasiłek, zmiana adresu pobytu
+    answer: >-
+      ZUS i pracodawca mogą sprawdzić, czy właściwie wykorzystujesz zwolnienie, także w miejscu Twojego
+      pobytu. Prawo do pieniędzy za całe zwolnienie tracisz, jeśli pracujesz zarobkowo albo robisz coś,
+      co utrudnia lub wydłuża leczenie. Zwykłe czynności dnia codziennego są dozwolone. Jeśli zmieniasz
+      adres pobytu, zawiadom firmę i ZUS w ciągu 3 dni. Od 1 stycznia 2027 r. lekarz może na Twoją
+      prośbę nie wystawić zwolnienia z drugiej pracy, którą da się wykonywać mimo choroby.
+    basis: [ZASILKOWA art. 17, ZASILKOWA art. 59, ZASILKOWA art. 68, ZASILKOWA art. 68c]
+    questions:
+      - Czy ktoś może mnie skontrolować na L4?
+      - Czy na zwolnieniu mogę wyjść do sklepu?
+      - Kontrola z ZUS w domu podczas choroby
+      - Za co można stracić zasiłek chorobowy?
+      - Czy na zwolnieniu lekarskim mogę dorabiać?
+      - Czy mogę wyjechać, będąc na L4?
+      - Czy pracodawca może sprawdzić, czy naprawdę choruję?
+      - Choruję u rodziców, czy muszę podać inny adres?
+
+  - id: zasilek-opiekunczy
+    title: Zasiłek opiekuńczy na chore dziecko lub bliskiego
+    scope: płatna opieka nad chorym dzieckiem lub członkiem rodziny (zwolnienie lekarskie na opiekę), nagle zamknięte przedszkole
+    answer: >-
+      Gdy musisz osobiście zająć się chorym dzieckiem do 14 lat albo zdrowym do 8 lat, bo nagle
+      zamknięto żłobek, przedszkole lub szkołę, masz zasiłek opiekuńczy: 80% podstawy, do 60 dni w roku.
+      Na innego chorego członka rodziny, z którym mieszkasz, jest do 14 dni. Razem to najwyżej 60 dni w
+      roku, wspólnie dla wszystkich opiekunów. Zasiłku nie ma, gdy opiekę może zapewnić inny członek
+      rodziny, który z Tobą mieszka; nie dotyczy to chorego dziecka do 2 lat.
+    basis: [ZASILKOWA art. 32, ZASILKOWA art. 33, ZASILKOWA art. 34, ZASILKOWA art. 35]
+    questions:
+      - Dziecko jest chore, jakie wolne mi przysługuje?
+      - Ile dni zasiłku opiekuńczego mam w roku?
+      - Ile płacą za opiekę nad chorym dzieckiem?
+      - Przedszkole zostało nagle zamknięte, co mogę zrobić?
+      - Czy dostanę zwolnienie lekarskie na opiekę nad chorą żoną?
+      - L4 na dziecko, ile to dni?
+      - Zasiłek na opiekę nad chorym rodzicem, z którym mieszkam
+      - Czy babcia w domu wyklucza zasiłek na dziecko?
+
+  - id: choroba-ochrona
+    title: Zwolnienie z pracy w czasie choroby
+    scope: czy pracodawca może wypowiedzieć umowę w czasie L4 i po bardzo długiej chorobie
+    answer: >-
+      W czasie zwolnienia lekarskiego pracodawca nie może wypowiedzieć Ci umowy. Może ją jednak
+      rozwiązać bez wypowiedzenia po bardzo długiej chorobie: po 3 miesiącach, jeśli pracujesz w firmie
+      krócej niż pół roku, a w pozostałych przypadkach po wyczerpaniu zasiłku i pierwszych 3 miesięcy
+      świadczenia rehabilitacyjnego. Gdy wrócisz do pracy, nie wolno już tego zrobić, ale zwykłe
+      wypowiedzenie znów jest możliwe. Ochrona nie działa przy upadłości lub likwidacji firmy ani przy
+      zwolnieniu dyscyplinarnym.
+    basis: [KP art. 41, KP art. 53, KP art. 41^1 § 1, KP art. 52]
+    questions:
+      - Czy można mnie zwolnić na L4?
+      - Czy pracodawca może wypowiedzieć umowę w czasie choroby?
+      - Długo choruję, czy stracę pracę?
+      - Po jakim czasie choroby mogą rozwiązać ze mną umowę?
+      - Dostałem wypowiedzenie, będąc na zwolnieniu lekarskim
+      - Czy po powrocie ze zwolnienia mogą mnie zwolnić za chorobę?
+      - Ochrona przed utratą pracy podczas choroby
+      - Zwolnienie z pracy z powodu długotrwałej niezdolności
+
+  - id: wypadek-przy-pracy
+    title: Wypadek przy pracy
+    scope: co zrobić po wypadku w pracy, co musi zrobić pracodawca, ile płacą za zwolnienie
+    answer: >-
+      O wypadku od razu powiedz przełożonemu. Pracodawca zapewnia pierwszą pomoc, ustala okoliczności
+      i przyczyny wypadku i spisuje protokół. Za zwolnienie lekarskie po takim wypadku należy się 100%
+      podstawy od pierwszego dnia, bez względu na to, jak długo jesteś ubezpieczony. Wypadek w podróży
+      służbowej zwykle traktuje się tak samo.
+    basis: [KP art. 211, KP art. 234, WYPADKOWA art. 3, WYPADKOWA art. 8, WYPADKOWA art. 9 ust. 1]
+    questions:
+      - Miałem wypadek w pracy, co robić?
+      - Ile płacą za zwolnienie po wypadku przy pracy?
+      - Komu zgłosić wypadek w pracy?
+      - Kto sporządza protokół powypadkowy?
+      - Skręciłam kostkę na schodach w biurze
+      - Czy wypadek na delegacji to wypadek przy pracy?
+      - Co uznaje się za wypadek przy pracy?
+      - Czy wypadek w firmie jest płatny od pierwszego dnia?
+
+  - id: wypadek-w-drodze
+    title: Wypadek w drodze do pracy lub z pracy
+    scope: pieniądze za zwolnienie po wypadku w drodze między domem a pracą
+    answer: >-
+      Za zwolnienie lekarskie po wypadku w drodze do pracy lub z pracy dostajesz 100% podstawy zamiast
+      80%. Prawo do tych pieniędzy masz od pierwszego dnia ubezpieczenia, bez czekania 30 dni. Przepisy
+      traktują to osobno, nie jako wypadek przy pracy.
+    basis: [KP art. 92 § 1, ZASILKOWA art. 4 ust. 3, ZASILKOWA art. 11 ust. 2, EMERYTURY art. 57b ust. 1]
+    questions:
+      - Miałem wypadek w drodze do pracy, co mi przysługuje?
+      - Ile płacą za L4 po wypadku w drodze z pracy?
+      - Potrącił mnie samochód, gdy szedłem do pracy
+      - Stłuczka w drodze do biura a chorobowe
+      - Czy wypadek w drodze do pracy to wypadek przy pracy?
+      - Złamałam rękę, wracając z pracy do domu
+      - Czy za wypadek w drodze dostanę 100 procent?
+      - Wypadek na rowerze w drodze do pracy
+
+  - id: badania-lekarskie
+    title: Badania lekarskie do pracy
+    scope: badania wstępne, okresowe i kontrolne po chorobie dłuższej niż 30 dni; kto kieruje i kto płaci
+    answer: >-
+      Badania wstępne robisz przed rozpoczęciem pracy, okresowe w trakcie zatrudnienia, a kontrolne po
+      chorobie dłuższej niż 30 dni. Kieruje na nie i płaci za nie pracodawca. Okresowe i kontrolne odbywają
+      się w miarę możliwości w godzinach pracy i ten czas jest płatny. Bez aktualnego orzeczenia
+      pracodawca nie może dopuścić Cię do pracy.
+    basis: [KP art. 229]
+    questions:
+      - Czy po długiej chorobie muszę zrobić badania?
+      - Kto płaci za badania medycyny pracy?
+      - Kiedy trzeba zrobić badania okresowe?
+      - Czy badania lekarskie robi się w godzinach pracy?
+      - Co to są badania kontrolne po zwolnieniu?
+      - Czy mogę zacząć pracę bez badań wstępnych?
+      - Skąd wziąć skierowanie do lekarza medycyny pracy?
+      - Kończy mi się ważność badań lekarskich

@@ -1,0 +1,252 @@
+category: Umowa i jej zakończenie
+entries:
+  - id: umowa-probna
+    title: Umowa na okres próbny
+    scope: jak długo może trwać, czy można ją przedłużyć albo zawrzeć drugi raz
+    answer: >-
+      Umowa próbna może trwać najwyżej 3 miesiące. Jeśli firma planuje potem umowę krótszą niż 6
+      miesięcy, próba trwa do 1 miesiąca, a jeśli umowę na co najmniej 6, ale mniej niż 12 miesięcy, do
+      2 miesięcy; te dwa limity można raz wydłużyć o miesiąc, gdy uzasadnia to rodzaj pracy. Kolejna
+      umowa próbna z tą samą osobą jest możliwa tylko do innego rodzaju pracy. W umowie można zapisać,
+      że próba przedłuży się o czas urlopu lub choroby.
+    basis: [KP art. 25]
+    questions:
+      - Ile może trwać okres próbny?
+      - Czy umowę próbną można przedłużyć?
+      - Czy mogę dostać drugą umowę na okres próbny?
+      - Umowa próbna na trzy miesiące
+      - Od czego zależy długość okresu próbnego?
+      - Czy urlop lub choroba wydłuża okres próbny?
+      - Ten sam pracodawca proponuje mi kolejny okres próbny
+      - Maksymalna długość umowy na próbę
+
+  - id: umowa-terminowa-limit
+    title: Ile umów na czas określony
+    scope: 33 miesiące i 3 umowy, potem umowa na czas nieokreślony
+    answer: >-
+      Z tym samym pracodawcą możesz mieć najwyżej 3 umowy na czas określony, razem nie dłużej niż
+      33 miesiące. Czwarta umowa albo praca ponad 33 miesiące oznacza z mocy prawa umowę na czas
+      nieokreślony. Limity nie obejmują między innymi umów na zastępstwo oraz prac sezonowych
+      i dorywczych.
+    basis: [KP art. 25^1]
+    questions:
+      - Ile umów na czas określony można podpisać?
+      - Kiedy umowa zmienia się w stałą?
+      - Co oznacza zasada 33 miesięcy i trzech umów?
+      - Mam już trzecią umowę terminową, co dalej?
+      - Jak długo można pracować na umowie na czas określony?
+      - Czy pracodawca musi dać mi umowę na czas nieokreślony?
+      - Czy umowa na zastępstwo wlicza się do limitu?
+      - Czwarta umowa terminowa z tą samą firmą
+
+  - id: druga-praca
+    title: Druga praca
+    scope: czy można dorabiać u innego pracodawcy lub na zleceniu, zakaz konkurencji
+    answer: >-
+      Pracodawca nie może zabronić Ci drugiej pracy, ani na umowie o pracę, ani na zleceniu, i nie może
+      Cię za nią zwolnić. Wyjątkiem jest umowa o zakazie konkurencji, która może wykluczyć pracę dla
+      konkurenta, oraz szczególne przepisy dla niektórych zawodów.
+    basis: [KP art. 26^1, KP art. 29^4 § 1, KP art. 101^1 § 1]
+    questions:
+      - Czy mogę mieć drugą pracę?
+      - Czy pracodawca może zwolnić mnie za dodatkowe zlecenie?
+      - Czy pracodawca może zabronić mi dorabiania?
+      - Chcę wziąć dodatkowy etat w innej firmie
+      - Zakaz konkurencji a druga praca
+      - Czy mogę dorabiać na zleceniu, pracując na etacie?
+      - Praca po godzinach dla innej firmy
+      - Dwa etaty jednocześnie
+
+  - id: wypowiedzenie-okres
+    title: Okres wypowiedzenia
+    scope: ile trwa przy umowie na czas określony i nieokreślony, kiedy się kończy, jak je złożyć
+    answer: >-
+      Okres wypowiedzenia zależy od czasu pracy u tego pracodawcy, razem z wcześniejszym zleceniem lub
+      własną działalnością dla tej samej firmy: 2 tygodnie przy pracy krótszej niż 6 miesięcy, 1 miesiąc
+      od 6 miesięcy i 3 miesiące od 3 lat. Dotyczy to umów na czas określony i nieokreślony, bez względu
+      na to, kto wypowiada. Okres liczony w tygodniach kończy się w sobotę, a w miesiącach ostatniego
+      dnia miesiąca, więc miesięczne wypowiedzenie złożone 15 marca kończy się 30 kwietnia.
+      Wypowiedzenie składa się na piśmie.
+    basis: [KP art. 36 § 1, KP art. 30 § 2^1-3, KP art. 302^1 § 8]
+    questions:
+      - Jaki mam okres wypowiedzenia?
+      - Ile trwa wypowiedzenie po trzech latach pracy?
+      - Od kiedy liczy się okres wypowiedzenia?
+      - Chcę złożyć wypowiedzenie, ile jeszcze będę pracować?
+      - Okres wypowiedzenia umowy na czas nieokreślony
+      - Pracuję osiem miesięcy, ile wynosi wypowiedzenie?
+      - Kiedy kończy się miesięczne wypowiedzenie złożone w połowie miesiąca?
+      - Jak złożyć wypowiedzenie?
+
+  - id: wypowiedzenie-probna
+    title: Wypowiedzenie na okresie próbnym
+    scope: jak zakończyć umowę próbną i po ilu dniach
+    answer: >-
+      Na okresie próbnym wypowiedzenie trwa 3 dni robocze, jeśli próba nie przekracza 2 tygodni, 1
+      tydzień, gdy jest dłuższa, a 2 tygodnie przy pełnych 3 miesiącach próby. Okres liczony w
+      tygodniach kończy się w sobotę. Nie trzeba podawać przyczyny. Bez wypowiedzenia umowa kończy się
+      sama z ostatnim dniem okresu próbnego.
+    basis: [KP art. 34, KP art. 30 § 2-4]
+    questions:
+      - Jak rozwiązać umowę na okres próbny?
+      - Ile trwa wypowiedzenie na okresie próbnym?
+      - Czy mogę odejść w trakcie okresu próbnego?
+      - Zwolnili mnie na próbnym, ile jeszcze pracuję?
+      - Czy na umowie próbnej trzeba podać powód wypowiedzenia?
+      - Wypowiedzenie umowy próbnej na trzy miesiące
+      - Nie podoba mi się nowa praca, jestem na okresie próbnym
+      - Czy umowa próbna kończy się sama?
+
+  - id: wypowiedzenie-bez-pracy
+    title: Zwolnienie z obowiązku pracy na wypowiedzeniu
+    scope: czy trzeba przychodzić do pracy w okresie wypowiedzenia i czy płacą
+    answer: >-
+      W okresie wypowiedzenia pracodawca może zwolnić Cię z obowiązku świadczenia pracy i nie potrzebuje do
+      tego Twojej zgody. Zachowujesz wtedy prawo do wynagrodzenia do końca wypowiedzenia. Samemu nie można
+      zdecydować, że przestaje się przychodzić, ale możesz o to poprosić.
+    basis: [KP art. 36^2]
+    questions:
+      - Czy muszę przychodzić do pracy w okresie wypowiedzenia?
+      - Co to jest zwolnienie ze świadczenia pracy?
+      - Szef powiedział, żebym już nie przychodził do końca wypowiedzenia
+      - Czy na wypowiedzeniu bez pracy dostanę pełną pensję?
+      - Czy mogę poprosić o zwolnienie z obowiązku pracy?
+      - Zwolnienie z obowiązku świadczenia pracy a wynagrodzenie
+      - Kto decyduje, czy w trakcie wypowiedzenia pracuję?
+      - Siedzę w domu na wypowiedzeniu, czy mi za to płacą?
+
+  - id: porozumienie-stron
+    title: Rozwiązanie umowy za porozumieniem stron
+    scope: odejście w uzgodnionym dniu, szybciej niż po okresie wypowiedzenia
+    answer: >-
+      Umowę można rozwiązać za porozumieniem stron w dowolnym uzgodnionym dniu, nawet od razu, ale żadna ze
+      stron nie musi się na to zgodzić. Gdy wypowiedzenie już złożono, możecie też ustalić wcześniejszy
+      koniec umowy; formalnie nadal kończy się ona wtedy za wypowiedzeniem.
+    basis: [KP art. 30 § 1, KP art. 36 § 6]
+    questions:
+      - Jak odejść za porozumieniem stron?
+      - Czy pracodawca musi zgodzić się na porozumienie stron?
+      - Chcę odejść szybciej niż po okresie wypowiedzenia
+      - Czym różni się porozumienie stron od wypowiedzenia?
+      - Czy można skrócić okres wypowiedzenia?
+      - Kiedy kończy się umowa przy porozumieniu stron?
+      - Nowa firma chce mnie od poniedziałku, jak szybko mogę odejść?
+      - Pracodawca proponuje mi rozstanie za porozumieniem
+
+  - id: zwolnienie-dyscyplinarne
+    title: Zwolnienie dyscyplinarne
+    scope: kiedy pracodawca może rozwiązać umowę bez wypowiedzenia z winy pracownika
+    answer: >-
+      Pracodawca może rozwiązać umowę bez wypowiedzenia z Twojej winy w trzech przypadkach: za ciężkie
+      naruszenie podstawowych obowiązków, za przestępstwo oczywiste lub stwierdzone prawomocnym
+      wyrokiem, które uniemożliwia dalszą pracę na stanowisku, oraz za zawinioną utratę potrzebnych do
+      niej uprawnień. Ma na to miesiąc od chwili, gdy się o tym dowiedział, i musi podać przyczynę na
+      piśmie. Do sądu pracy możesz pójść w ciągu 21 dni.
+    basis: [KP art. 52, KP art. 30 § 3-4, KP art. 264 § 2]
+    questions:
+      - Za co można dostać dyscyplinarkę?
+      - Co to jest zwolnienie dyscyplinarne?
+      - Czy pracodawca może zwolnić mnie z dnia na dzień?
+      - Ile czasu ma pracodawca na zwolnienie dyscyplinarne?
+      - Zwolnienie z artykułu 52
+      - Zwolnili mnie bez wypowiedzenia z mojej winy
+      - Czy za spóźnienia grozi dyscyplinarka?
+      - Kierowca stracił prawo jazdy, czy mogą go zwolnić od razu?
+
+  - id: odejscie-natychmiast
+    title: Odejście bez wypowiedzenia z winy pracodawcy
+    scope: natychmiastowe odejście, gdy pracodawca ciężko narusza obowiązki albo praca szkodzi zdrowiu
+    answer: >-
+      Możesz odejść od razu, bez wypowiedzenia, gdy pracodawca ciężko narusza podstawowe obowiązki wobec
+      Ciebie, na przykład nie wypłaca pensji, albo gdy lekarz stwierdzi, że praca szkodzi Twojemu zdrowiu,
+      a firma nie da Ci innej w wyznaczonym terminie. Zrób to na piśmie, z podaniem przyczyny, w ciągu
+      miesiąca, odkąd o niej wiesz. Przy winie pracodawcy masz prawo do odszkodowania w wysokości pensji za
+      okres wypowiedzenia. Jeśli powód okaże się nieuzasadniony, odszkodowania może żądać firma.
+    basis: [KP art. 55, KP art. 52 § 2, KP art. 61^1, KP art. 94]
+    questions:
+      - Czy mogę odejść z pracy z dnia na dzień?
+      - Pracodawca łamie moje prawa, czy mogę od razu odejść?
+      - Natychmiastowe rozwiązanie umowy przez pracownika
+      - Rozwiązanie umowy z winy pracodawcy
+      - Jakie odszkodowanie dostanę, gdy odejdę z winy firmy?
+      - Rzucam pracę bez wypowiedzenia, co mi grozi?
+      - Praca szkodzi mojemu zdrowiu, czy mogę odejść bez wypowiedzenia?
+      - Ile mam czasu na odejście z winy pracodawcy?
+
+  - id: odwolanie-do-sadu
+    title: Odwołanie od zwolnienia do sądu pracy
+    scope: termin, koszty i czego można żądać po niesłusznym zwolnieniu
+    answer: >-
+      Od wypowiedzenia albo zwolnienia bez wypowiedzenia możesz odwołać się do sądu pracy w ciągu 21 dni od
+      doręczenia pisma. Możesz żądać przywrócenia do pracy albo odszkodowania; przy wypowiedzeniu to zwykle
+      od 2 tygodni do 3 miesięcy pensji. Za wniesienie sprawy nie płacisz. Opłata pojawia się dopiero przy
+      apelacji, gdy spór dotyczy ponad 50 000 zł.
+    basis: [KP art. 264, KP art. 45, KP art. 47^1, KOSZTY art. 96 ust. 1, KOSZTY art. 35 ust. 1]
+    questions:
+      - Jak odwołać się od wypowiedzenia?
+      - Ile mam dni na odwołanie do sądu pracy?
+      - Czy sprawa w sądzie pracy kosztuje?
+      - Nie zgadzam się ze zwolnieniem, co mogę zrobić?
+      - Jakie odszkodowanie za bezprawne zwolnienie?
+      - Czy sąd może przywrócić mnie do pracy?
+      - Zwolnili mnie bez powodu, gdzie się odwołać?
+      - Pozew przeciwko pracodawcy o niesłuszne zwolnienie
+
+  - id: odprawa-zwolnienie
+    title: Odprawa przy zwolnieniu
+    scope: likwidacja stanowiska, zwolnienia grupowe, ile pensji odprawy
+    answer: >-
+      Odprawa należy się, gdy pracodawca zatrudniający co najmniej 20 osób rozwiązuje umowę z przyczyn,
+      które nie dotyczą pracownika, na przykład likwiduje stanowisko. To jedna pensja, gdy pracujesz w
+      firmie krócej niż 2 lata, dwie przy 2-8 latach i trzy powyżej 8 lat (licząc też wcześniejsze
+      zlecenie lub własną działalność dla tej firmy), ale nie więcej niż 15-krotność płacy minimalnej.
+      Przysługuje przy zwolnieniach grupowych, a także indywidualnych, jeśli to jedyny powód rozstania.
+    basis: [ZWOLNIENIA art. 1, ZWOLNIENIA art. 8, ZWOLNIENIA art. 10, KP art. 302^1 § 8]
+    questions:
+      - Czy dostanę odprawę, gdy mnie zwolnią?
+      - Ile wynosi odprawa przy likwidacji stanowiska?
+      - Kiedy należy się odprawa pieniężna?
+      - Zwolnienia grupowe, ile pensji odprawy dostanę?
+      - Firma redukuje etaty, co mi przysługuje?
+      - Czy w małej firmie też należy się odprawa?
+      - Pracuję pięć lat, jaka będzie odprawa?
+      - Czy odprawa należy się, gdy sam odchodzę?
+
+  - id: ochrona-przedemerytalna
+    title: Ochrona przed zwolnieniem przed emeryturą
+    scope: zakaz wypowiedzenia na 4 lata przed wiekiem emerytalnym
+    answer: >-
+      Pracodawca nie może wypowiedzieć Ci umowy, gdy do wieku emerytalnego brakuje Ci najwyżej 4 lat, a staż
+      pozwoli Ci wtedy uzyskać emeryturę. Wiek emerytalny to 60 lat dla kobiet i 65 lat dla mężczyzn, więc
+      ochrona zaczyna się w wieku 56 i 61 lat. Nie działa przy upadłości lub likwidacji firmy i nie chroni
+      przed zwolnieniem dyscyplinarnym.
+    basis: [KP art. 39, KP art. 41^1, KP art. 52, EMERYTURY art. 24 ust. 1]
+    questions:
+      - Co to jest ochrona przedemerytalna?
+      - Od jakiego wieku nie można mnie zwolnić?
+      - Mam 62 lata, czy pracodawca może mi wypowiedzieć umowę?
+      - Ile lat przed emeryturą jestem chroniony?
+      - Zwolnienie pracownika tuż przed emeryturą
+      - Czy kobieta po 56. roku życia jest chroniona przed zwolnieniem?
+      - Brakuje mi trzech lat do emerytury, czy mogą mnie zwolnić?
+      - Czy ochrona przed emeryturą działa przy likwidacji firmy?
+
+  - id: wypowiedzenie-zmieniajace
+    title: Zmiana warunków pracy lub płacy przez pracodawcę
+    scope: wypowiedzenie zmieniające, obniżka pensji, inne stanowisko, zastępcza praca do 3 miesięcy
+    answer: >-
+      Pracodawca nie może sam obniżyć pensji ani na stałe zmienić stanowiska: potrzebuje Twojej zgody albo
+      wypowiedzenia zmieniającego z nowymi warunkami na piśmie. Jeśli ich nie chcesz, złóż odmowę przed
+      upływem połowy okresu wypowiedzenia; umowa skończy się wtedy z jego końcem. Brak odpowiedzi oznacza
+      zgodę. Bez wypowiedzenia firma może powierzyć Ci inną pracę na najwyżej 3 miesiące w roku, bez obniżki
+      pensji i zgodnie z kwalifikacjami.
+    basis: [KP art. 42]
+    questions:
+      - Czy pracodawca może obniżyć mi pensję?
+      - Co to jest wypowiedzenie zmieniające?
+      - Dostałem nowe warunki pracy, czy muszę je przyjąć?
+      - Co się stanie, gdy odmówię nowych warunków?
+      - Ile mam czasu na odmowę nowych warunków?
+      - Szef przeniósł mnie na inne stanowisko
+      - Czy mogę tymczasowo dostać inną pracę niż w umowie?
+      - Zmiana umowy bez mojej zgody

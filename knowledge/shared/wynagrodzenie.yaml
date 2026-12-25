@@ -1,0 +1,172 @@
+category: Wynagrodzenie
+entries:
+  - id: wyplata-termin
+    title: Termin wypłaty
+    scope: do którego dnia pracodawca musi zapłacić, co gdy dzień wypłaty jest wolny, przelew czy gotówka
+    answer: >-
+      Pensję wypłaca się co najmniej raz w miesiącu, w stałym terminie, najpóźniej 10. dnia następnego
+      miesiąca. Jeśli termin wypada w dzień wolny od pracy, pieniądze powinny być dzień wcześniej. Dokładną
+      datę ustala firma. Wypłata trafia na wskazany przez Ciebie rachunek, chyba że złożysz wniosek o gotówkę.
+    basis: [KP art. 85, KP art. 86 § 3]
+    questions:
+      - Kiedy jest wypłata?
+      - Do którego dnia miesiąca pracodawca musi wypłacić pensję?
+      - Dzień wypłaty wypada w niedzielę, kiedy dostanę pieniądze?
+      - Ile razy w miesiącu płaci się wynagrodzenie?
+      - Czy mogę dostać pensję w gotówce?
+      - Którego dostanę przelew z pensją?
+      - Termin wypłaty wynagrodzenia
+      - Kiedy zapłacą mi za poprzedni miesiąc?
+
+  - id: wyplata-opozniona
+    title: Spóźniona lub niewypłacona pensja
+    scope: pracodawca nie zapłacił w terminie; odsetki, przedawnienie, co można zrobić
+    answer: >-
+      Możesz żądać odsetek ustawowych za opóźnienie: stopa referencyjna NBP plus 5,5 punktu procentowego
+      w skali roku. Zaległej pensji możesz dochodzić w sądzie pracy, a roszczenie przedawnia się po 3
+      latach. Gdy pracodawca ciężko narusza ten obowiązek, na przykład w ogóle nie płaci, możesz też
+      rozwiązać umowę bez wypowiedzenia z jego winy; przy drobnym opóźnieniu ryzykujesz jednak, że to
+      firma zażąda odszkodowania.
+    basis: [KP art. 85, KC art. 481 § 1-2, KP art. 300, KP art. 291 § 1, KP art. 55 § 1^1, KP art. 61^1, KP art. 242 § 1]
+    questions:
+      - Nie dostałem wypłaty na czas, co robić?
+      - Pracodawca spóźnia się z pensją
+      - Czy należą mi się odsetki za opóźnioną wypłatę?
+      - Jak odzyskać zaległe wynagrodzenie?
+      - Firma nie zapłaciła mi za ostatni miesiąc
+      - Po jakim czasie przedawnia się zaległa pensja?
+      - Przelew z pensją nie przyszedł w terminie
+      - Szef mówi, że zapłaci później, jakie mam prawa?
+
+  - id: placa-minimalna
+    title: Płaca minimalna
+    scope: kwota w 2026 i 2027 roku, część etatu, stawka godzinowa, co się do niej nie wlicza
+    answer: >-
+      Płaca minimalna na pełnym etacie wynosi w 2026 r. 4806 zł brutto, a od 1 stycznia 2027 r. 4950 zł
+      brutto. Na część etatu liczy się ją proporcjonalnie. Nie wlicza się do niej między innymi pieniędzy za
+      nadgodziny ani dodatków: nocnego, stażowego i za szczególne warunki pracy. Minimalna stawka godzinowa
+      przy zleceniach to 31,40 zł w 2026 r. i 32,30 zł w 2027 r.
+    basis: [STAWKI-2026 § 1, STAWKI-2026 § 2, STAWKI-2027 § 1, STAWKI-2027 § 2, MINIMALNE art. 6, MINIMALNE art. 8, MINIMALNE art. 8a ust. 1]
+    questions:
+      - Ile wynosi płaca minimalna?
+      - Jaka jest najniższa krajowa w 2026 roku?
+      - Ile wyniesie minimalne wynagrodzenie w 2027 roku?
+      - Jaka jest minimalna stawka godzinowa?
+      - Płaca minimalna na pół etatu
+      - Czy nadgodziny wliczają się do płacy minimalnej?
+      - Zarabiam mniej niż najniższa krajowa
+      - Od kiedy rośnie płaca minimalna?
+
+  - id: potracenia
+    title: Potrącenia z pensji
+    scope: komornik, alimenty, zaliczki, kary, kwota wolna, zgoda na inne potrącenia
+    answer: >-
+      Bez Twojej zgody z pensji można potrącić alimenty (do 3/5), inne długi z tytułem wykonawczym i
+      zaliczki (do połowy) oraz kary pieniężne z Kodeksu pracy. Przy długach innych niż alimenty musi Ci
+      zostać płaca minimalna po odliczeniu składek i podatku (na część etatu proporcjonalnie mniej), a
+      przy zaliczkach 75% tej kwoty. Na każde inne potrącenie potrzebna jest Twoja pisemna zgoda.
+    basis: [KP art. 87, KP art. 87^1, KP art. 91]
+    questions:
+      - Ile komornik może zabrać z pensji?
+      - Czy pracodawca może potrącić coś bez mojej zgody?
+      - Jaka część wynagrodzenia jest wolna od zajęcia?
+      - Ile mogą potrącić na alimenty?
+      - Firma odjęła mi z wypłaty pieniądze, czy mogła?
+      - Mam komornika, ile zostanie mi na rękę?
+      - Potrącenie z wynagrodzenia za zgubiony sprzęt
+      - Zajęcie wynagrodzenia przez komornika
+
+  - id: ppk-wplaty
+    title: Ile się odkłada w PPK
+    scope: wpłaty pracownika, firmy i państwa do pracowniczych planów kapitałowych
+    answer: >-
+      Do PPK wpłacasz 2% wynagrodzenia, a firma dokłada 1,5%. Państwo daje 250 zł na powitanie i 240 zł
+      rocznie, jeśli wpłaty osiągną wymagany próg. Możesz zadeklarować dodatkowo do 2%, a firma do 2,5%.
+      Jeśli ze wszystkich źródeł zarabiasz w miesiącu najwyżej 120% płacy minimalnej, możesz zmniejszyć
+      swoją wpłatę, ale nie poniżej 0,5%.
+    basis: [PPK art. 26, PPK art. 27, PPK art. 31, PPK art. 32]
+    questions:
+      - Ile z pensji idzie na PPK?
+      - Ile dopłaca pracodawca do PPK?
+      - Jakie są dopłaty państwa do PPK?
+      - Ile wynosi wpłata powitalna?
+      - Czy mogę wpłacać więcej do PPK?
+      - Czy mogę zmniejszyć swoją wpłatę do PPK?
+      - Procent wynagrodzenia na pracownicze plany kapitałowe
+      - Dlaczego z wypłaty potrącają mi pieniądze na PPK?
+
+  - id: ppk-rezygnacja
+    title: Rezygnacja z PPK
+    scope: jak się wypisać, ponowny zapis co 4 lata, powrót do wpłat
+    answer: >-
+      Udział w PPK jest dobrowolny. Aby zrezygnować z wpłat, złóż pracodawcy pisemną deklarację; wpłaty
+      ustają od tego samego miesiąca. Co 4 lata, od 1 kwietnia, firma wznawia wpłaty (najbliżej w 2027 r.),
+      więc deklarację trzeba wtedy złożyć ponownie. Do wpłat możesz wrócić w każdej chwili. Osoby w wieku od
+      55 do 70 lat zapisuje się tylko na ich wniosek.
+    basis: [PPK art. 23, PPK art. 15, PPK art. 144]
+    questions:
+      - Jak wypisać się z PPK?
+      - Czy PPK jest obowiązkowe?
+      - Nie chcę oszczędzać w PPK
+      - Czy muszę ponawiać rezygnację z PPK?
+      - Kiedy firma znowu zapisze mnie do PPK?
+      - Czy mogę wrócić do PPK po rezygnacji?
+      - Gdzie złożyć deklarację rezygnacji z PPK?
+      - Mam 57 lat, czy zapiszą mnie do PPK automatycznie?
+
+  - id: delegacja
+    title: Podróż służbowa w kraju (dieta, nocleg, przejazd)
+    scope: ile wynosi dieta i kiedy przysługuje, zwrot kosztów, termin rozliczenia
+    answer: >-
+      Dieta w kraju to 45 zł za dobę. Gdy podróż trwa najwyżej dobę, za 8-12 godzin dostajesz połowę, za
+      dłuższy czas całość, a poniżej 8 godzin nic; zapewnione posiłki zmniejszają dietę. Firma zwraca też
+      przejazd i nocleg: hotel do 900 zł za dobę albo ryczałt 67,50 zł bez rachunku. Wyjazd rozlicz w ciągu
+      14 dni. Firma może mieć własne zasady, ale dieta nie może być niższa niż 45 zł.
+    basis: [KP art. 77^5, PODROZE § 2, PODROZE § 5, PODROZE § 7, PODROZE § 8]
+    questions:
+      - Ile wynosi dieta za delegację?
+      - Kiedy przysługuje dieta w podróży służbowej?
+      - Jak rozliczyć delegację?
+      - Ile dni mam na rozliczenie wyjazdu służbowego?
+      - Czy zwrócą mi za hotel w delegacji?
+      - Jadę służbowo do innego miasta na 10 godzin, czy dostanę dietę?
+      - Czy śniadanie w hotelu obniża dietę?
+      - Zwrot kosztów biletów za podróż służbową
+
+  - id: zfss
+    title: Fundusz socjalny i wczasy pod gruszą
+    scope: ZFŚS, dopłata do wypoczynku, od czego zależy, świadczenie urlopowe w małej firmie
+    answer: >-
+      Zakładowy Fundusz Świadczeń Socjalnych co do zasady tworzą firmy, które 1 stycznia zatrudniają co
+      najmniej 50 osób w przeliczeniu na pełne etaty; w firmach od 20 do 49 osób powstaje na wniosek
+      związku zawodowego. Dopłaty, na przykład do wypoczynku, zależą od sytuacji życiowej, rodzinnej i
+      materialnej, więc nie każdy dostaje tyle samo. Mniejsza firma może zamiast tego wypłacać
+      świadczenie urlopowe osobom, które biorą urlop na co najmniej 14 kolejnych dni kalendarzowych,
+      razem z weekendami.
+    basis: [ZFSS art. 3, ZFSS art. 4, ZFSS art. 8 ust. 1]
+    questions:
+      - Co to są wczasy pod gruszą?
+      - Kto może korzystać z funduszu socjalnego?
+      - Czy dostanę dopłatę do wakacji?
+      - Od czego zależy wysokość dopłaty z ZFŚS?
+      - Czy każda firma musi mieć fundusz socjalny?
+      - Co to jest świadczenie urlopowe?
+      - Dofinansowanie z funduszu świadczeń socjalnych
+      - Dlaczego kolega dostał wyższą dopłatę z funduszu niż ja?
+
+  - id: pit-11
+    title: PIT-11 od pracodawcy
+    scope: kiedy pracownik dostaje informację o dochodach, także po odejściu z firmy
+    answer: >-
+      PIT-11 za dany rok pracodawca przesyła Ci najpóźniej do końca lutego następnego roku. Jeśli odejdziesz
+      w trakcie roku, możesz złożyć pisemny wniosek i dostać go w ciągu 14 dni.
+    basis: [PIT art. 39 ust. 1-2, PIT art. 42g ust. 1]
+    questions:
+      - Kiedy dostanę PIT-11?
+      - Do kiedy pracodawca musi wysłać PIT-11?
+      - Nie pracuję już w firmie, kiedy przyjdzie PIT?
+      - Czy mogę dostać PIT-11 wcześniej?
+      - Potrzebuję informacji o dochodach do rozliczenia podatku
+      - Nie dostałem jeszcze PIT-u z pracy
+      - PIT od byłego pracodawcy
+      - Skąd wziąć dane do zeznania podatkowego?

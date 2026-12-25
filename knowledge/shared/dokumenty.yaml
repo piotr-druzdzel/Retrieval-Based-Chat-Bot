@@ -1,0 +1,100 @@
+category: Dokumenty i zasady w pracy
+entries:
+  - id: swiadectwo-pracy
+    title: Świadectwo pracy
+    scope: kiedy się je dostaje, co gdy go nie ma albo zawiera błąd
+    answer: >-
+      Świadectwo pracy dostajesz w dniu, w którym kończy się umowa, a jeśli to niemożliwe, firma wysyła
+      je w ciągu 7 dni. Nie może uzależniać go od rozliczenia się z firmą. Na wniosek o poprawienie
+      błędu masz 14 dni, a po odmowie kolejne 14 dni na wystąpienie do sądu pracy. Jeśli z powodu braku
+      lub błędu świadectwa jesteś bez pracy, możesz żądać odszkodowania za najwyżej 6 tygodni.
+    basis: [KP art. 97, KP art. 99]
+    questions:
+      - Kiedy dostanę świadectwo pracy?
+      - Co zrobić, gdy w świadectwie pracy jest błąd?
+      - Pracodawca nie wydał mi świadectwa pracy
+      - Czy mogą wstrzymać świadectwo pracy do oddania sprzętu?
+      - Ile dni ma firma na wysłanie świadectwa pracy?
+      - Jak sprostować świadectwo pracy?
+      - Dokument potwierdzający zatrudnienie po odejściu z firmy
+      - Odszkodowanie za brak świadectwa pracy
+
+  - id: monitoring
+    title: Kamery i kontrola służbowej poczty
+    scope: gdzie mogą być kamery, jak długo trzyma się nagrania, czytanie służbowej skrzynki
+    answer: >-
+      Pracodawca może używać kamer, jeśli to niezbędne dla bezpieczeństwa, ochrony mienia, kontroli
+      produkcji lub tajemnicy firmy. Co do zasady nie wolno ich stosować w toaletach, szatniach,
+      stołówkach i palarniach, a nagrania przechowuje się najwyżej 3 miesiące. Firma może też
+      kontrolować służbową pocztę, ale bez naruszania tajemnicy korespondencji. O monitoringu uprzedza
+      co najmniej 2 tygodnie przed jego uruchomieniem, a nowe osoby przed dopuszczeniem do pracy.
+    basis: [KP art. 22^2, KP art. 22^3]
+    questions:
+      - Czy w pracy mogą być kamery?
+      - Czy szef może czytać moją służbową pocztę?
+      - Jak długo firma przechowuje nagrania z kamer?
+      - Czy kamera w szatni jest legalna?
+      - Czy pracodawca musi uprzedzić o monitoringu?
+      - Kontrola służbowej skrzynki mailowej
+      - Czy mogą mnie nagrywać w biurze?
+      - Monitoring w zakładzie pracy
+
+  - id: mobbing
+    title: Mobbing
+    scope: co nim jest, a co nie, zadośćuczynienie, obowiązki pracodawcy
+    answer: >-
+      Mobbing to uporczywe nękanie, czyli powtarzalne, nawracające lub stałe, na przykład upokarzanie,
+      zastraszanie, nieuzasadniona krytyka albo izolowanie od zespołu. Pojedynczy incydent ani rzeczowa
+      krytyka pracy nie są mobbingiem. Pracodawca ma obowiązek mu przeciwdziałać i na niego reagować.
+      Możesz żądać od niego odszkodowania lub zadośćuczynienia, co najmniej sześciokrotności płacy
+      minimalnej, jeśli nękanie trwało jeszcze po 5 listopada 2026 r.
+    basis: [KP art. 94^3, MOBBING-2026 art. 3, MOBBING-2026 art. 6]
+    questions:
+      - Co to jest mobbing?
+      - Kierownik ciągle mnie poniża przy zespole
+      - Czy krytyka szefa to już mobbing?
+      - Jakie odszkodowanie za mobbing?
+      - Co powinien zrobić pracodawca, gdy zgłoszę mobbing?
+      - Współpracownicy mnie izolują i ośmieszają
+      - Jestem nękany w pracy
+      - Czy jednorazowe zachowanie może być mobbingiem?
+
+  - id: kara-porzadkowa
+    title: Upomnienie, nagana i kara pieniężna
+    scope: za co pracodawca może ukarać, w jakim terminie, sprzeciw
+    answer: >-
+      Za naruszenie porządku, zasad BHP albo nieusprawiedliwioną nieobecność możesz dostać upomnienie
+      lub naganę. Kara pieniężna grozi tylko za naruszenie zasad BHP lub przeciwpożarowych, opuszczenie
+      pracy bez usprawiedliwienia oraz alkohol lub podobne środki w pracy, najwyżej jednodniowa pensja
+      za każde naruszenie. Pracodawca musi Cię najpierw wysłuchać i zdążyć w ciągu 2 tygodni, odkąd się
+      dowiedział, i 3 miesięcy od naruszenia. Sprzeciw złóż w ciągu 7 dni. Po roku nienagannej pracy
+      karę usuwa się z akt.
+    basis: [KP art. 108, KP art. 109, KP art. 112, KP art. 113]
+    questions:
+      - Za co można dostać naganę?
+      - Dostałem upomnienie, czy mogę się odwołać?
+      - Ile czasu ma pracodawca na ukaranie pracownika?
+      - Kiedy nagana znika z akt?
+      - Czy pracodawca może nałożyć karę pieniężną?
+      - Kara za spóźnienie do pracy
+      - Do kiedy złożyć sprzeciw od kary porządkowej?
+      - Czy przed naganą muszą mnie wysłuchać?
+
+  - id: okulary
+    title: Okulary i przerwy przy pracy z komputerem
+    scope: okulary lub soczewki od firmy, przerwa po każdej godzinie przy monitorze
+    answer: >-
+      Jeśli pracujesz przy monitorze co najmniej połowę dnia pracy, a badanie okulistyczne z medycyny pracy
+      wykaże taką potrzebę, firma musi zapewnić Ci okulary lub szkła kontaktowe. Przepis nie podaje kwoty,
+      więc sprawdź zasady w swojej firmie. Po każdej godzinie przy ekranie masz co najmniej 5 minut przerwy
+      wliczanej do czasu pracy, chyba że przeplatasz tę pracę innymi zadaniami.
+    basis: [MONITORY § 2, MONITORY § 7, MONITORY § 8]
+    questions:
+      - Czy firma zwróci mi za okulary?
+      - Jak dostać dofinansowanie do okularów?
+      - Czy należą mi się soczewki kontaktowe do pracy przy komputerze?
+      - Ile przerw mam przy pracy przed monitorem?
+      - Pracuję cały dzień przy komputerze i pogorszył mi się wzrok
+      - Kto płaci za okulary do pracy przy ekranie?
+      - Pięć minut przerwy po godzinie przy komputerze
+      - Kiedy pracodawca musi zapewnić okulary korekcyjne?

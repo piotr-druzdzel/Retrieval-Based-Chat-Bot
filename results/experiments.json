@@ -1,0 +1,412 @@
+{
+ "steps": [
+  {
+   "step": "model",
+   "first": 0.682,
+   "among": 0.8438,
+   "wrong": 0.0026,
+   "cost": 1.1283
+  },
+  {
+   "step": "repair",
+   "first": 0.704,
+   "among": 0.864,
+   "wrong": 0.0079,
+   "cost": 1.1601,
+   "saved": -0.0317,
+   "saved_interval": [
+    -0.1117,
+    0.0377
+   ]
+  },
+  {
+   "step": "two examples",
+   "first": 0.7371,
+   "among": 0.8934,
+   "wrong": 0.0093,
+   "cost": 1.0423,
+   "saved": 0.1177,
+   "saved_interval": [
+    0.0321,
+    0.2094
+   ]
+  },
+  {
+   "step": "n-grams",
+   "first": 0.7831,
+   "among": 0.9062,
+   "wrong": 0.0119,
+   "cost": 0.9418,
+   "saved": 0.1005,
+   "saved_interval": [
+    0.0244,
+    0.1765
+   ]
+  }
+ ],
+ "typing": {
+  "questions": 544,
+  "first": {
+   "bm25, raw": {
+    "as typed": 0.671,
+    "correct": 0.6875,
+    "no diacritics": 0.6875,
+    "no diacritics, slips in 20% of the words": 0.6434,
+    "no diacritics, slips in 40% of the words": 0.6029
+   },
+   "bm25, repaired": {
+    "as typed": 0.6783,
+    "correct": 0.6857,
+    "no diacritics": 0.6857,
+    "no diacritics, slips in 20% of the words": 0.6703,
+    "no diacritics, slips in 40% of the words": 0.663
+   },
+   "ngrams, raw": {
+    "as typed": 0.6783,
+    "correct": 0.6801,
+    "no diacritics": 0.6801,
+    "no diacritics, slips in 20% of the words": 0.6562,
+    "no diacritics, slips in 40% of the words": 0.6348
+   },
+   "ngrams, repaired": {
+    "as typed": 0.682,
+    "correct": 0.6801,
+    "no diacritics": 0.6801,
+    "no diacritics, slips in 20% of the words": 0.6722,
+    "no diacritics, slips in 40% of the words": 0.6673
+   },
+   "classifier, raw": {
+    "as typed": 0.6967,
+    "correct": 0.7059,
+    "no diacritics": 0.7059,
+    "no diacritics, slips in 20% of the words": 0.6759,
+    "no diacritics, slips in 40% of the words": 0.6562
+   },
+   "classifier, repaired": {
+    "as typed": 0.7077,
+    "correct": 0.7114,
+    "no diacritics": 0.7114,
+    "no diacritics, slips in 20% of the words": 0.6955,
+    "no diacritics, slips in 40% of the words": 0.6906
+   },
+   "mmlw-roberta-base, raw": {
+    "as typed": 0.7022,
+    "correct": 0.7831,
+    "no diacritics": 0.739,
+    "no diacritics, slips in 20% of the words": 0.671,
+    "no diacritics, slips in 40% of the words": 0.5938
+   },
+   "mmlw-roberta-base, repaired": {
+    "as typed": 0.7371,
+    "correct": 0.7592,
+    "no diacritics": 0.7592,
+    "no diacritics, slips in 20% of the words": 0.7359,
+    "no diacritics, slips in 40% of the words": 0.7132
+   },
+   "mmlw-roberta-base+ngrams, raw": {
+    "as typed": 0.7831,
+    "correct": 0.8125,
+    "no diacritics": 0.7978,
+    "no diacritics, slips in 20% of the words": 0.761,
+    "no diacritics, slips in 40% of the words": 0.7077
+   },
+   "mmlw-roberta-base+ngrams, repaired": {
+    "as typed": 0.7831,
+    "correct": 0.7996,
+    "no diacritics": 0.796,
+    "no diacritics, slips in 20% of the words": 0.7849,
+    "no diacritics, slips in 40% of the words": 0.7727
+   }
+  }
+ },
+ "examples": {
+  "ngrams": {
+   "1": {
+    "first": 0.2537,
+    "among": 0.3937,
+    "cost": 2.0193,
+    "runs": 5
+   },
+   "2": {
+    "first": 0.382,
+    "among": 0.5452,
+    "cost": 1.813,
+    "runs": 5
+   },
+   "3": {
+    "first": 0.4813,
+    "among": 0.6452,
+    "cost": 1.6254,
+    "runs": 5
+   },
+   "4": {
+    "first": 0.5312,
+    "among": 0.6949,
+    "cost": 1.5378,
+    "runs": 5
+   },
+   "6": {
+    "first": 0.6294,
+    "among": 0.7768,
+    "cost": 1.3053,
+    "runs": 5
+   },
+   "8": {
+    "first": 0.682,
+    "among": 0.829,
+    "cost": 1.1786,
+    "runs": 1
+   }
+  },
+  "classifier": {
+   "1": {
+    "first": 0.2643,
+    "among": 0.3974,
+    "cost": 2.0124,
+    "runs": 5
+   },
+   "2": {
+    "first": 0.3857,
+    "among": 0.5342,
+    "cost": 1.8024,
+    "runs": 5
+   },
+   "3": {
+    "first": 0.4945,
+    "among": 0.6585,
+    "cost": 1.5704,
+    "runs": 5
+   },
+   "4": {
+    "first": 0.55,
+    "among": 0.7092,
+    "cost": 1.4823,
+    "runs": 5
+   },
+   "6": {
+    "first": 0.646,
+    "among": 0.7857,
+    "cost": 1.2804,
+    "runs": 5
+   },
+   "8": {
+    "first": 0.7077,
+    "among": 0.8548,
+    "cost": 1.1124,
+    "runs": 1
+   }
+  },
+  "mmlw-roberta-base": {
+   "1": {
+    "first": 0.3423,
+    "among": 0.5217,
+    "cost": 1.8688,
+    "runs": 5
+   },
+   "2": {
+    "first": 0.4882,
+    "among": 0.6599,
+    "cost": 1.6481,
+    "runs": 5
+   },
+   "3": {
+    "first": 0.5875,
+    "among": 0.7669,
+    "cost": 1.4222,
+    "runs": 5
+   },
+   "4": {
+    "first": 0.6287,
+    "among": 0.8074,
+    "cost": 1.3063,
+    "runs": 5
+   },
+   "6": {
+    "first": 0.693,
+    "among": 0.8603,
+    "cost": 1.1579,
+    "runs": 5
+   },
+   "8": {
+    "first": 0.7371,
+    "among": 0.8934,
+    "cost": 1.0423,
+    "runs": 1
+   }
+  },
+  "mmlw-roberta-base+ngrams": {
+   "1": {
+    "first": 0.3614,
+    "among": 0.5283,
+    "cost": 1.846,
+    "runs": 5
+   },
+   "2": {
+    "first": 0.4974,
+    "among": 0.6765,
+    "cost": 1.5963,
+    "runs": 5
+   },
+   "3": {
+    "first": 0.6136,
+    "among": 0.7743,
+    "cost": 1.3937,
+    "runs": 5
+   },
+   "4": {
+    "first": 0.6485,
+    "among": 0.8195,
+    "cost": 1.2693,
+    "runs": 5
+   },
+   "6": {
+    "first": 0.7331,
+    "among": 0.868,
+    "cost": 1.0545,
+    "runs": 5
+   },
+   "8": {
+    "first": 0.7831,
+    "among": 0.9062,
+    "cost": 0.9418,
+    "runs": 1
+   }
+  }
+ },
+ "additions": {
+  "entries": 107,
+  "questions": 511,
+  "before": {
+   "vain": 0.7515,
+   "honest": 0.2133,
+   "wrong": 0.0352
+  },
+  "after": {
+   "right": 0.4031,
+   "offered": 0.4697,
+   "missed": 0.0744,
+   "declined": 0.045,
+   "wrong": 0.0078
+  },
+  "milliseconds_to_add": {
+   "ngrams": 26.3,
+   "classifier": 477.5,
+   "mmlw-roberta-base+ngrams": 50.2
+  }
+ },
+ "gaps": {
+  "ngrams": {
+   "alike": 0.32,
+   "purity": 0.9465,
+   "completeness": 0.6156,
+   "groups": 163,
+   "questions": 212,
+   "topics": 106
+  },
+  "mmlw-roberta-base": {
+   "alike": 0.76,
+   "purity": 0.6619,
+   "completeness": 0.7351,
+   "groups": 92,
+   "questions": 212,
+   "topics": 106
+  },
+  "mmlw-roberta-base+ngrams": {
+   "alike": 0.66,
+   "purity": 0.8373,
+   "completeness": 0.7013,
+   "groups": 121,
+   "questions": 212,
+   "topics": 106
+  },
+  "example": "10 questions without an answer, 4 subjects\n\n3 x kiedy wyplacaja trzynastke?  [latarnia, zawias; near latarnia-wyplata]\n    czy dostane trzynastke?\n    trzynasta pensja, komu przysluguje?\n\n3 x potrzebuje zaswiadczenia o zarobkach do kredytu  [latarnia, zawias; near pit-11]\n    kto wystawi mi zaswiadczenie o zarobkach dla banku?\n    zaswiadczenie do kredytu hipotecznego, jak dostac?\n\n2 x czy moge przyjsc do biura z psem?  [latarnia; near praca-zdalna-rezygnacja]\n    pies w biurze, mozna?\n\n2 x zaliczka na poczet pensji, da sie?  [zawias; near wyplata-opozniona]\n    chce wziac zaliczke z wyplaty",
+  "mean_likeness_on_dev": {
+   "same topic": 0.6371,
+   "other topics": 0.5532
+  }
+ },
+ "speed": {
+  "machine": "Apple M5 Pro",
+  "threads": 4,
+  "questions": 200,
+  "methods": {
+   "bm25": {
+    "load_seconds": 0.0,
+    "index_seconds": 0.05,
+    "median_ms": 0.4,
+    "p95_ms": 0.5,
+    "download_mb": 0
+   },
+   "ngrams": {
+    "load_seconds": 0.0,
+    "index_seconds": 0.03,
+    "median_ms": 0.6,
+    "p95_ms": 0.7,
+    "download_mb": 0
+   },
+   "classifier": {
+    "load_seconds": 0.0,
+    "index_seconds": 0.54,
+    "median_ms": 0.6,
+    "p95_ms": 0.7,
+    "download_mb": 0
+   },
+   "e5-small": {
+    "load_seconds": 0.62,
+    "index_seconds": 0.87,
+    "median_ms": 4.5,
+    "p95_ms": 5.0,
+    "download_mb": 493
+   },
+   "mmlw-e5-small": {
+    "load_seconds": 0.67,
+    "index_seconds": 0.84,
+    "median_ms": 4.3,
+    "p95_ms": 4.8,
+    "download_mb": 258
+   },
+   "mmlw-roberta-base": {
+    "load_seconds": 0.06,
+    "index_seconds": 2.07,
+    "median_ms": 11.0,
+    "p95_ms": 11.7,
+    "download_mb": 255
+   },
+   "minilm": {
+    "load_seconds": 0.25,
+    "index_seconds": 0.84,
+    "median_ms": 4.5,
+    "p95_ms": 5.3,
+    "download_mb": 500
+   },
+   "e5-small+ngrams": {
+    "load_seconds": 0.68,
+    "index_seconds": 0.87,
+    "median_ms": 4.8,
+    "p95_ms": 5.3,
+    "download_mb": 493
+   },
+   "mmlw-e5-small+ngrams": {
+    "load_seconds": 0.58,
+    "index_seconds": 0.87,
+    "median_ms": 4.7,
+    "p95_ms": 5.4,
+    "download_mb": 258
+   },
+   "mmlw-roberta-base+ngrams": {
+    "load_seconds": 0.06,
+    "index_seconds": 2.08,
+    "median_ms": 12.1,
+    "p95_ms": 17.5,
+    "download_mb": 255
+   },
+   "minilm+ngrams": {
+    "load_seconds": 0.24,
+    "index_seconds": 0.71,
+    "median_ms": 5.0,
+    "p95_ms": 5.7,
+    "download_mb": 500
+   }
+  }
+ }
+}

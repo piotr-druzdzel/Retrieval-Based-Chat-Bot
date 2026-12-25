@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zapytaj kadry</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M8 4h24a5 5 0 0 1 5 5v16a5 5 0 0 1-5 5H18l-8 7v-7H8a5 5 0 0 1-5-5V9a5 5 0 0 1 5-5z' fill='%231f6fd1'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --blue: #1f6fd1; --blue-soft: #e8f1fd; --orange: #c9540f; --orange-soft: #fdeee5;
+    --aqua: #00805f; --aqua-soft: #e3f6f0; --violet: #6a4ce2; --violet-soft: #efecfc;
+    --ink: #191919; --muted: #5f6368; --line: #e3e6ea; --paper: #ffffff; --ground: #f5f7f9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; height: 100vh; display: grid; grid-template-columns: 300px 1fr;
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink); background: var(--ground);
+  }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -0.01em; }
+  h2 { font-size: 13px; margin: 28px 0 10px; color: var(--muted); font-weight: 600; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+  aside { background: var(--paper); border-right: 1px solid var(--line); padding: 24px 20px; overflow: auto; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .company {
+    display: block; width: 100%; text-align: left; background: none; margin-bottom: 8px;
+    border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px;
+  }
+  .company small { display: block; color: var(--muted); font-size: 13px; line-height: 1.35; }
+  .company[aria-pressed="true"] { border-color: var(--blue); background: var(--blue-soft); }
+  .legend { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+  .legend li { margin-bottom: 10px; color: var(--muted); }
+  .legend b { color: var(--ink); display: block; }
+  .note { font-size: 13px; color: var(--muted); margin-top: 28px; }
+
+  main { display: flex; flex-direction: column; min-width: 0; height: 100vh; }
+  #talk { flex: 1; overflow: auto; padding: 24px 32px; }
+  #talk > * { max-width: 740px; margin: 0 auto 14px; }
+  .mine { display: flex; justify-content: flex-end; }
+  .mine p { margin: 0; background: var(--blue); color: #fff; padding: 9px 16px; border-radius: 18px 18px 4px 18px; max-width: 80%; overflow-wrap: anywhere; }
+  .reply { background: var(--paper); border: 1px solid var(--line); border-radius: 4px 18px 18px 18px; padding: 16px 20px; }
+  .reply h3 { margin: 6px 0; font-size: 18px; }
+  .reply p { margin: 6px 0; }
+  .tag { display: inline-block; font-size: 13px; font-weight: 600; padding: 1px 10px; border-radius: 99px; }
+  .answer .tag, .legend .a { color: var(--aqua); background: var(--aqua-soft); }
+  .ask .tag, .legend .q { color: var(--orange); background: var(--orange-soft); }
+  .decline .tag, .legend .d { color: var(--violet); background: var(--violet-soft); }
+  .tag.own { color: var(--blue) !important; background: var(--blue-soft) !important; margin-left: 6px; }
+  .legend .tag { margin-right: 8px; }
+  .sources { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 10px; font-size: 14px; color: var(--muted); }
+  .sources p { margin: 2px 0; }
+  a { color: var(--blue); }
+  .options { display: grid; gap: 8px; margin-top: 12px; }
+  .options button { text-align: left; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 9px 14px; }
+  .options button:hover:enabled { border-color: var(--orange); background: var(--orange-soft); }
+  .options button:disabled { cursor: default; color: var(--muted); }
+  .options .chosen:disabled { border-color: var(--orange); background: var(--orange-soft); color: var(--ink); }
+  .options .none { color: var(--muted); }
+  details { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+  summary { cursor: pointer; color: var(--blue); font-size: 14px; }
+
+  form { border-top: 1px solid var(--line); background: var(--paper); padding: 14px 32px 10px; }
+  form div { max-width: 740px; margin: 0 auto; display: flex; gap: 10px; }
+  input { flex: 1; min-width: 0; font: inherit; padding: 11px 16px; border: 1px solid #c4cad1; border-radius: 12px; }
+  form button { border: 0; background: var(--blue); color: #fff; font-weight: 600; border-radius: 12px; padding: 0 22px; }
+  form p { max-width: 740px; margin: 8px auto 0; font-size: 13px; color: var(--muted); }
+
+  @media (max-width: 800px) {
+    body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; height: 100dvh; }
+    aside { border-right: 0; border-bottom: 1px solid var(--line); padding: 14px 16px; }
+    aside h2, .legend, .note, .company small { display: none; }
+    #companies { display: flex; gap: 8px; margin-top: 12px; }
+    .company { margin: 0; padding: 7px 12px; }
+    main { height: auto; min-height: 0; }
+    #talk { padding: 16px; }
+    form { padding: 12px 16px 8px; }
+  }
+</style>
+</head>
+<body>
+<aside>
+  <div class="brand">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+      <path d="M8 4h24a5 5 0 0 1 5 5v16a5 5 0 0 1-5 5H18l-8 7v-7H8a5 5 0 0 1-5-5V9a5 5 0 0 1 5-5z" fill="#1f6fd1"/>
+      <text x="20" y="24" font-size="19" font-weight="700" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif">§</text>
+    </svg>
+    <h1>Zapytaj kadry</h1>
+  </div>
+  <h2 id="where">Gdzie pracujesz?</h2>
+  <div id="companies" role="group" aria-labelledby="where"></div>
+  <h2>Czego się spodziewać</h2>
+  <ul class="legend">
+    <li><b><span class="tag a">Odpowiedź</span></b> zatwierdzona, z podstawą prawną</li>
+    <li><b><span class="tag q">Dopytuję</span></b> gdy pasuje więcej niż jeden temat</li>
+    <li><b><span class="tag d">Nie wiem</span></b> gdy nie ma pewnej odpowiedzi</li>
+  </ul>
+  <p class="note">Obie firmy są wymyślone. Przepisy są prawdziwe.</p>
+</aside>
+<main>
+  <div id="talk" role="log" aria-live="polite" aria-label="Rozmowa"></div>
+  <form id="form">
+    <div>
+      <input id="question" maxlength="500" autocomplete="off" aria-label="Twoje pytanie" placeholder="Na przykład: przepadnie mi zaległy urlop?">
+      <button>Zapytaj</button>
+    </div>
+    <p>To ogólna informacja, a nie porada prawna.</p>
+  </form>
+</main>
+<script>
+"use strict";
+const talk = document.getElementById("talk");
+const field = document.getElementById("question");
+let company = null;
+
+// All text goes into the page as text, never as HTML.
+function make(tag, className, ...children) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.append(...children);
+  return node;
+}
+
+async function call(path, body) {
+  const options = body && {
+    method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body),
+  };
+  const response = await fetch(path, options || {});
+  if (!response.ok) throw new Error(response.status);
+  return response.json();
+}
+
+function say(node) {
+  talk.append(node);
+  node.scrollIntoView({block: "end"});
+}
+
+// Polish typography does not leave a one-letter word at the end of a line.
+function paragraph(text) {
+  return make("p", "", text.replace(/(?<=\s|^)([aiouwz]) /gi, "$1\u00a0"));
+}
+
+function polishDate(iso) {
+  return iso.split("-").reverse().join(".");
+}
+
+function basis(card) {
+  const box = make("div", "sources");
+  const acts = new Map();
+  for (const source of card.sources) {
+    if (!acts.has(source.act)) acts.set(source.act, []);
+    acts.get(source.act).push(source);
+  }
+  for (const [act, places] of acts) {
+    const line = make("p", "", `${act}: `);
+    places.forEach((source, i) => {
+      const link = make("a", "", source.place);
+      link.href = source.link;
+      link.target = "_blank";
+      link.rel = "noreferrer";
+      line.append(i ? ", " : "", link);
+    });
+    line.append(` (${places[0].journal}, tekst z ${polishDate(places[0].date)})`);
+    box.append(line);
+  }
+  return box;
+}
+
+function answer(card) {
+  const node = make("div", "reply answer", make("span", "tag", "Odpowiedź"));
+  if (card.company) node.append(make("span", "tag own", `Zasada w firmie ${card.company}`));
+  node.append(make("h3", "", card.title), paragraph(card.answer));
+  if (card.sources.length) node.append(basis(card));
+  if (card.general) {
+    node.append(make("details", "", make("summary", "", "Co mówi prawo"),
+      paragraph(card.general.answer), basis(card.general)));
+  }
+  return node;
+}
+
+function askBack(reply, question) {
+  const options = make("div", "options");
+  const node = make("div", "reply ask",
+    make("span", "tag", "Dopytuję"), paragraph(reply.message), options);
+  const lock = locked => options.querySelectorAll("button").forEach(b => { b.disabled = locked; });
+  const choose = (button, path, body) => button.addEventListener("click", async () => {
+    lock(true);
+    button.classList.add("chosen");
+    if (!await request(path, body, question)) {
+      lock(false);
+      button.classList.remove("chosen");
+    }
+    field.focus();
+  });
+  for (const option of reply.options) {
+    const button = make("button", "", option.title);
+    choose(button, `/api/companies/${company.id}/entries/${option.id}`);
+    options.append(button);
+  }
+  const none = make("button", "none", "Żaden z nich");
+  choose(none, "/api/none-of-these", {company: company.id, question});
+  options.append(none);
+  return node;
+}
+
+function decline(reply) {
+  const node = make("div", "reply decline",
+    make("span", "tag", "Nie wiem"), paragraph(reply.message));
+  if (reply.contact) node.append(paragraph(`Zapytaj człowieka: ${reply.contact}`));
+  return node;
+}
+
+function show(reply, question) {
+  if (reply.action === "answer") say(answer(reply.card));
+  else if (reply.action === "ask") say(askBack(reply, question));
+  else say(decline(reply));
+}
+
+// Show the reply, unless the person has gone over to the other company in the meantime.
+async function request(path, body, question) {
+  const asking = company;
+  const reply = await call(path, body).catch(() => null);
+  if (company === asking) {
+    if (reply) show(reply, question);
+    else say(make("div", "reply", make("p", "", "Coś poszło nie tak. Spróbuj jeszcze raz.")));
+  }
+  return reply !== null;
+}
+
+function ask(question) {
+  say(make("div", "mine", make("p", "", question)));
+  return request("/api/ask", {company: company.id, question}, question);
+}
+
+function enter(chosen, all) {
+  company = chosen;
+  document.querySelectorAll(".company").forEach((button, i) => {
+    button.setAttribute("aria-pressed", String(all[i] === chosen));
+  });
+  talk.replaceChildren();
+}
+
+document.getElementById("form").addEventListener("submit", event => {
+  event.preventDefault();
+  const question = field.value.trim();
+  field.value = "";
+  if (question && company) ask(question);
+});
+
+(async () => {
+  const all = await call("/api/companies");
+  for (const one of all) {
+    const button = make("button", "company", one.name, make("small", "", one.about));
+    button.type = "button";
+    button.addEventListener("click", () => { enter(one, all); field.focus(); });
+    document.getElementById("companies").append(button);
+  }
+  // A link may choose the company and ask questions: /?firma=zawias&q=ile%20dni%20urlopu
+  const link = new URLSearchParams(location.search);
+  enter(all.find(one => one.id === link.get("firma")) || all[0], all);
+  for (const question of link.getAll("q")) await ask(question);
+  field.focus();
+})();
+</script>
+</body>
+</html>

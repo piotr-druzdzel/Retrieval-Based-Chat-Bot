@@ -1,0 +1,188 @@
+id: zawias
+name: Zielony Zawias
+about: wymyślona fabryka mebli, trzy zmiany, 340 osób
+contact: Dział kadr, budynek B, pokój 12, kadry@zielony-zawias.example.com
+entries:
+  - id: zawias-wyplata
+    overrides: wyplata-termin
+    title: Termin wypłaty
+    scope: dzień wypłaty w firmie i co, gdy wypada w dzień wolny
+    answer: >-
+      Pensję za dany miesiąc dostajesz 8. dnia następnego miesiąca. Jeśli to sobota, niedziela lub święto,
+      przelew przychodzi w ostatni dzień roboczy przed tym terminem. Premię produkcyjną wypłacamy razem
+      z pensją.
+    questions:
+      - Którego dnia miesiąca przychodzi pensja w naszej firmie?
+      - Kiedy wypłacana jest premia produkcyjna?
+
+  - id: zawias-praca-zdalna
+    overrides: praca-zdalna-zasady
+    title: Praca zdalna w firmie
+    scope: kto w firmie może pracować z domu i ile dni w tygodniu
+    answer: >-
+      Zdalnie pracują tylko biuro, planowanie i księgowość, do 2 dni w tygodniu po okresie próbnym. Na
+      produkcji i w magazynie nie ma pracy zdalnej. Limit nie dotyczy osób, którym firma nie może
+      odmówić, na przykład kobiet w ciąży i rodziców dzieci do 4 lat. Wniosek składasz w systemie
+      kadrowym, a zatwierdza go kierownik działu.
+    questions:
+      - Kto w naszej firmie może pracować zdalnie?
+      - Ile dni w tygodniu można u nas pracować z domu?
+
+  - id: zawias-nieobecnosc
+    overrides: nieobecnosc-zgloszenie
+    title: Zgłoszenie nieobecności
+    scope: do kogo zadzwonić, gdy nie przyjdzie się na zmianę
+    answer: >-
+      Zadzwoń do brygadzisty swojej zmiany najpóźniej godzinę przed jej początkiem, a gdy to niemożliwe,
+      jak najszybciej, najpóźniej drugiego dnia nieobecności. Numer jest na odwrocie identyfikatora. W
+      biurze dzwoni się do kierownika działu. Wiadomość do kolegi nie wystarczy.
+    questions:
+      - Do kogo dzwonić, gdy nie przyjdę na zmianę?
+      - Ile przed zmianą trzeba zgłosić nieobecność?
+
+  - id: zawias-grafik
+    overrides: grafik
+    title: Grafik i zamiana zmian
+    scope: kiedy pojawia się grafik zmian i jak zamienić się z kimś zmianą
+    answer: >-
+      Grafik na kolejny miesiąc jest w systemie kadrowym i na tablicy przy wejściu od 20. dnia miesiąca.
+      Zmianę możesz zamienić z osobą z tej samej brygady. Zamianę zatwierdza brygadzista, najpóźniej 2 dni
+      wcześniej.
+    questions:
+      - Gdzie znajdę grafik zmian?
+      - Jak zamienić się zmianą z kolegą?
+
+  - id: zawias-noc
+    overrides: praca-nocna
+    title: Nocna zmiana i dodatek
+    scope: godziny nocnej zmiany w firmie i stawka dodatku
+    answer: >-
+      Nocna zmiana trwa od 22:00 do 6:00. Za każdą jej godzinę dostajesz 9 zł dodatku, czyli więcej niż
+      minimum z Kodeksu pracy.
+    questions:
+      - W jakich godzinach jest u nas nocna zmiana?
+      - Jaką stawkę dodatku za noc płaci nasza firma?
+
+  - id: zawias-fundusz
+    overrides: zfss
+    title: Dopłata do wypoczynku z funduszu
+    scope: wczasy pod gruszą w firmie, termin wniosku, kwoty
+    answer: >-
+      Dopłatę do wypoczynku dostajesz raz w roku z funduszu socjalnego. Do 31 maja złóż wniosek i
+      oświadczenie o dochodach rodziny. Kwota wynosi od 600 do 1800 zł brutto i zależy od dochodu na
+      osobę. Pieniądze przychodzą 8 lipca, razem z pensją za czerwiec.
+    questions:
+      - Do kiedy złożyć wniosek o wczasy pod gruszą w naszej firmie?
+      - Ile wynosi dopłata do wypoczynku w naszej firmie?
+
+  - id: zawias-odziez
+    title: Ubranie i buty robocze
+    scope: skąd wziąć odzież roboczą, co ile wymiana, pranie
+    answer: >-
+      Ubranie i buty robocze odbierasz w magazynie w budynku C. Ubranie wymieniamy co 12 miesięcy, buty co
+      18, a zniszczone od razu. Pranie zapewnia firma: oddaj ubranie w piątek, odbierz w poniedziałek.
+    questions:
+      - Gdzie odebrać odzież roboczą?
+      - Co ile wymienia się buty robocze?
+      - Podarły mi się spodnie robocze
+      - Kto pierze ubrania robocze?
+      - Jak wymienić zniszczone obuwie ochronne?
+      - Potrzebuję nowego ubrania do pracy na hali
+
+  - id: zawias-medyczna
+    title: Prywatna opieka medyczna
+    scope: pakiet medyczny od firmy, dopisanie rodziny, koszt
+    answer: >-
+      Podstawowy pakiet medyczny masz bezpłatnie po 3 miesiącach pracy. Rodzinę możesz dopisać za 65 zł
+      miesięcznie. Zgłoszenie złożone do 15. dnia miesiąca działa od następnego miesiąca.
+    questions:
+      - Czy mamy prywatną opiekę medyczną?
+      - Jak dopisać rodzinę do pakietu medycznego?
+      - Ile kosztuje pakiet medyczny?
+      - Od kiedy mogę korzystać z prywatnej przychodni?
+      - Czy firma opłaca prywatnych lekarzy?
+      - Chcę zapisać dziecko do pakietu zdrowotnego
+
+  - id: zawias-stolowka
+    title: Stołówka i posiłki
+    scope: godziny stołówki, cena obiadu, posiłek na nocnej zmianie
+    answer: >-
+      Stołówka działa od 10:30 do 14:00 i od 18:00 do 20:00. Obiad kosztuje 12 zł, resztę dopłaca firma. Na
+      nocnej zmianie dostajesz bezpłatny ciepły posiłek.
+    questions:
+      - W jakich godzinach działa stołówka?
+      - Ile kosztuje obiad w stołówce?
+      - Czy na nocnej zmianie jest ciepły posiłek?
+      - Czy firma dopłaca do obiadów?
+      - Gdzie można zjeść coś ciepłego w pracy?
+      - Obiady pracownicze
+
+  - id: zawias-autobus
+    title: Autobus pracowniczy
+    scope: dowóz do fabryki, rozkład, opłata
+    answer: >-
+      Autobus pracowniczy dowozi na każdą zmianę i z niej odwozi. Odjeżdża z dworca 45 minut przed zmianą
+      i jest bezpłatny, wystarczy identyfikator. Rozkład przystanków wisi na tablicy przy wejściu.
+    questions:
+      - O której odjeżdża autobus pracowniczy?
+      - Czy firma dowozi do pracy?
+      - Ile kosztuje przejazd autobusem zakładowym?
+      - Skąd rusza transport na poranną zmianę?
+      - Nie mam samochodu, jak dojechać do fabryki?
+      - Rozkład autobusu dla pracowników
+
+  - id: zawias-parking
+    title: Parking dla pracowników
+    scope: gdzie parkować samochód i rower, wjazd na teren
+    answer: >-
+      Parking przy bramie nr 2 jest bezpłatny. Numer rejestracyjny zgłoś w portierni, a brama otworzy się sama.
+      Rowery zostawiasz w zamykanej wiacie obok budynku A.
+    questions:
+      - Gdzie mogę zaparkować samochód?
+      - Czy parking dla pracowników jest płatny?
+      - Jak zgłosić numer rejestracyjny auta?
+      - Gdzie zostawić rower?
+      - Nie otwiera mi się brama na parking
+      - Miejsce parkingowe przy fabryce
+
+  - id: zawias-paczki
+    title: Paczki świąteczne dla dzieci
+    scope: prezenty na Boże Narodzenie dla dzieci pracowników, zgłoszenie
+    answer: >-
+      Dzieci pracowników do 14 lat dostają od firmy paczkę na Boże Narodzenie. Zgłoś dziecko do 10
+      listopada w systemie kadrowym. Paczki wydajemy w pierwszym tygodniu grudnia w stołówce.
+    questions:
+      - Czy firma daje paczki na święta dla dzieci?
+      - Do kiedy zgłosić dziecko do paczki świątecznej?
+      - Gdzie odebrać prezent świąteczny dla dziecka?
+      - Do jakiego wieku dziecko dostaje paczkę?
+      - Upominki na Boże Narodzenie dla dzieci pracowników
+      - Kiedy wydawane są paczki?
+
+  - id: zawias-polecenie
+    title: Nagroda za polecenie pracownika
+    scope: premia za przyprowadzenie znajomego do pracy
+    answer: >-
+      Za polecenie osoby, która przepracuje u nas 3 miesiące, dostajesz 1000 zł brutto. Zgłoś ją w dziale kadr,
+      zanim przyjdzie na rozmowę.
+    questions:
+      - Czy dostanę nagrodę za polecenie znajomego?
+      - Ile wynosi premia za polecenie pracownika?
+      - Kolega chce u nas pracować, jak go zgłosić?
+      - Kiedy wypłacają bonus za polecenie?
+      - Znam kogoś na wolne stanowisko
+      - Program poleceń pracowniczych
+
+  - id: zawias-kontakt
+    title: Kontakt do działu kadr
+    scope: gdzie i kiedy zastać kadry, adres e-mail
+    answer: >-
+      Dział kadr przyjmuje w budynku B, pokój 12, od poniedziałku do piątku od 7:00 do 15:00, a w środy do
+      17:00. Możesz też napisać na kadry@zielony-zawias.example.com.
+    questions:
+      - Jak skontaktować się z kadrami?
+      - W jakich godzinach czynny jest dział kadr?
+      - Gdzie jest biuro kadr?
+      - Jaki jest adres e-mail do kadr?
+      - Do kogo zwrócić się w sprawach pracowniczych?
+      - Chcę porozmawiać z kimś z kadr

@@ -1,0 +1,236 @@
+category: Rodzice
+entries:
+  - id: ciaza-ochrona
+    title: Ochrona przed zwolnieniem w ciąży i na urlopie rodzicielskim
+    scope: czy pracodawca może wypowiedzieć umowę w ciąży, na macierzyńskim lub rodzicielskim; umowa terminowa w ciąży
+    answer: >-
+      W ciąży, na urlopie macierzyńskim oraz od złożenia wniosku o urlop rodzicielski lub ojcowski do
+      jego końca pracodawca nie może wypowiedzieć umowy; gdy wniosek złożysz dużo wcześniej, ochrona
+      zaczyna się 21 dni przed rodzicielskim, a 7 dni przed ojcowskim. Wyjątki to upadłość lub
+      likwidacja firmy oraz poważna wina pracownika, jeśli zgodzi się związek zawodowy. Umowa na czas
+      określony albo próbna dłuższa niż miesiąc, która skończyłaby się po trzecim miesiącu ciąży,
+      przedłuża się do dnia porodu. Nie dotyczy to umowy terminowej na zastępstwo.
+    basis: [KP art. 177]
+    questions:
+      - Czy można zwolnić pracownicę w ciąży?
+      - Jestem w ciąży, czy pracodawca może mi wypowiedzieć umowę?
+      - Co z umową na czas określony, która kończy się w trakcie ciąży?
+      - Czy umowa przedłuża się do dnia porodu?
+      - Czy na urlopie macierzyńskim jestem chroniona przed zwolnieniem?
+      - Czy mogą mnie zwolnić po złożeniu wniosku o urlop rodzicielski?
+      - Umowa próbna a ciąża
+      - Od kiedy działa ochrona przed wypowiedzeniem w ciąży?
+
+  - id: ciaza-czas-pracy
+    title: Czas pracy w ciąży
+    scope: nadgodziny, noce, delegacje i długie zmiany kobiety w ciąży
+    answer: >-
+      W ciąży nie wolno pracować w nadgodzinach ani w nocy, a dzienny czas pracy nie może przekraczać 8
+      godzin. Wyjazd służbowy jest możliwy tylko za Twoją zgodą. Gdy masz w grafiku noce, pracodawca
+      musi zmienić rozkład, dać Ci inną pracę, a jeśli to niemożliwe, zwolnić Cię na ten czas z
+      obowiązku pracy. Jeśli przez te ograniczenia przepracujesz mniej godzin, zachowujesz
+      wynagrodzenie.
+    basis: [KP art. 148, KP art. 178 § 1, KP art. 178^1, KP art. 179 § 4-5]
+    questions:
+      - Czy w ciąży mogę pracować w nadgodzinach?
+      - Ile godzin dziennie może pracować kobieta w ciąży?
+      - Czy pracodawca może mnie wysłać w delegację, gdy jestem w ciąży?
+      - Jestem w ciąży i mam w grafiku nocne zmiany
+      - Praca po 12 godzin a ciąża
+      - Czy w ciąży można pracować w nocy?
+      - Jakie ograniczenia czasu pracy mają kobiety w ciąży?
+      - Czy stracę na wypłacie, jeśli w ciąży skrócą mi zmiany?
+
+  - id: urlop-macierzynski
+    title: Urlop macierzyński (20 tygodni)
+    scope: długość urlopu po urodzeniu dziecka, część przed porodem, oddanie części ojcu
+    answer: >-
+      Po urodzeniu jednego dziecka masz 20 tygodni urlopu macierzyńskiego, przy bliźniętach 31, przy
+      trojaczkach 33, przy czworaczkach 35, a przy pięciorgu i więcej 37. Do 6 tygodni można wykorzystać
+      przed przewidywaną datą porodu. Po co najmniej 14 tygodniach po porodzie możesz wrócić do pracy,
+      jeśli resztę urlopu przejmie ojciec dziecka.
+    basis: [KP art. 180 § 1-4]
+    questions:
+      - Ile trwa urlop macierzyński?
+      - Ile tygodni macierzyńskiego przysługuje na bliźnięta?
+      - Czy mogę iść na macierzyński przed porodem?
+      - Czy ojciec może przejąć część urlopu macierzyńskiego?
+      - Po ilu tygodniach mogę wrócić z macierzyńskiego do pracy?
+      - Kiedy zaczyna się urlop macierzyński?
+      - Wymiar urlopu po urodzeniu jednego dziecka
+      - Rodzę w marcu, jak długo będę na macierzyńskim?
+
+  - id: urlop-uzupelniajacy
+    title: Dodatkowy urlop, gdy noworodek był w szpitalu
+    scope: uzupełniający urlop macierzyński dla rodziców wcześniaków i dzieci, które po porodzie leżały w szpitalu
+    answer: >-
+      Jeśli dziecko po porodzie leżało w szpitalu, po macierzyńskim matka albo ojciec ma tydzień
+      dodatkowego urlopu za każdy tydzień jego pobytu: do 15 tygodni przy porodzie przed ukończeniem 28.
+      tygodnia ciąży lub wadze do 1000 g, a w pozostałych przypadkach do 8 tygodni. Gdy dziecko urodziło
+      się po 37. tygodniu, musi spędzić w szpitalu co najmniej 2 kolejne dni, z których pierwszy wypada
+      między 5. a 28. dniem po porodzie; wystarczy więc, że zostało tam od urodzenia do 6. dnia. Wniosek
+      złóż najpóźniej 21 dni przed końcem macierzyńskiego.
+    basis: [KP art. 180^2]
+    questions:
+      - Urodziłam wcześniaka, czy mam dłuższy urlop macierzyński?
+      - Dodatkowe tygodnie urlopu za pobyt noworodka w szpitalu
+      - Co to jest uzupełniający urlop macierzyński?
+      - Dziecko leżało miesiąc w szpitalu po porodzie, czy macierzyński się wydłuży?
+      - Kiedy złożyć wniosek o uzupełniający urlop macierzyński?
+      - Ile dodatkowego urlopu dostają rodzice wcześniaków?
+      - Poród przed 28. tygodniem ciąży a długość urlopu
+      - Czy ojciec też może wziąć urlop za pobyt noworodka w szpitalu?
+
+  - id: urlop-rodzicielski
+    title: Urlop rodzicielski (41 tygodni)
+    scope: wymiar, podział między rodziców, 9 tygodni zarezerwowanych dla każdego z nich, termin wniosku
+    answer: >-
+      Rodzice mają razem do 41 tygodni urlopu rodzicielskiego, a przy porodzie mnogim do 43. Każde z nich
+      ma w tej puli 9 tygodni, których nie może oddać drugiemu. Urlop można wziąć najwyżej w 5 częściach,
+      do końca roku, w którym dziecko kończy 6 lat. Wniosek złóż co najmniej 21 dni wcześniej; pracodawca
+      musi go uwzględnić.
+    basis: [KP art. 182^1a, KP art. 182^1c, KP art. 182^1d]
+    questions:
+      - Ile trwa urlop rodzicielski?
+      - Czy ojciec ma osobną część urlopu rodzicielskiego?
+      - Na czym polega 9 tygodni urlopu, których nie można przenieść na drugiego rodzica?
+      - Do kiedy trzeba wykorzystać urlop rodzicielski?
+      - Na ile części można podzielić rodzicielski?
+      - Czy oboje rodzice mogą być na rodzicielskim w tym samym czasie?
+      - Ile dni wcześniej składa się wniosek o urlop rodzicielski?
+      - Jak podzielić się z partnerem urlopem rodzicielskim?
+
+  - id: urlop-ojcowski
+    title: Urlop ojcowski (2 tygodnie)
+    scope: dwa tygodnie tylko dla ojca w pierwszym roku życia dziecka
+    answer: >-
+      Ojciec ma do 2 tygodni urlopu ojcowskiego, do ukończenia przez dziecko 12 miesięcy. Może go wziąć
+      w całości albo w dwóch częściach, każda co najmniej tygodniowa. Wniosek składa najpóźniej 7 dni
+      przed rozpoczęciem i pracodawca musi go uwzględnić. Za ten czas przysługuje zasiłek macierzyński
+      w wysokości 100% podstawy.
+    basis: [KP art. 182^3, ZASILKOWA art. 31 ust. 1]
+    questions:
+      - Ile dni ma urlop ojcowski?
+      - Do kiedy ojciec musi wykorzystać swój urlop?
+      - Czy urlop ojcowski można podzielić na części?
+      - Czy za urlop ojcowski dostanę pełne wynagrodzenie?
+      - Jak złożyć wniosek o urlop ojcowski?
+      - Kiedy tata może wziąć dwa tygodnie z dzieckiem?
+      - Dziecko ma 10 miesięcy, czy zdążę jeszcze na ojcowski?
+      - Czy pracodawca może nie dać urlopu ojcowskiego?
+
+  - id: urlop-wychowawczy
+    title: Urlop wychowawczy (do 36 miesięcy)
+    scope: długi urlop na opiekę nad dzieckiem do 6 lat, bez wynagrodzenia
+    answer: >-
+      Po co najmniej 6 miesiącach zatrudnienia, licząc też poprzednie prace, możesz wziąć urlop
+      wychowawczy, do 36 miesięcy i najdalej do końca roku, w którym dziecko kończy 6 lat. Wymiar jest
+      wspólny dla obojga rodziców, ale każde ma 1 miesiąc tylko dla siebie. Urlop dzieli się najwyżej na
+      5 części, a wniosek składasz 21 dni wcześniej. Pracodawca za ten czas nie płaci. Możesz dorabiać,
+      jeśli nadal opiekujesz się dzieckiem, i wrócić wcześniej za zgodą firmy albo zawiadamiając ją 30
+      dni przed powrotem.
+    basis: [KP art. 186, KP art. 186^2 § 1, KP art. 186^3, KP art. 80]
+    questions:
+      - Ile trwa urlop wychowawczy?
+      - Kto może iść na wychowawczy?
+      - Czy urlop wychowawczy jest płatny?
+      - Do jakiego wieku dziecka przysługuje wychowawczy?
+      - Czy na wychowawczym mogę dorabiać?
+      - Chcę zostać z dzieckiem w domu po rodzicielskim
+      - Jak wcześnie złożyć wniosek o urlop wychowawczy?
+      - Czy mogę wrócić z wychowawczego przed czasem?
+
+  - id: obnizony-etat
+    title: Mniejszy etat zamiast urlopu wychowawczego
+    scope: rodzic uprawniony do wychowawczego chce pracować na część etatu
+    answer: >-
+      Jeśli masz prawo do urlopu wychowawczego, możesz zamiast niego zmniejszyć swój etat, ale nie
+      poniżej połowy pełnego etatu. Gdy oboje rodzice pracują na umowie o pracę, korzysta z tego jedno z
+      nich. Wniosek złóż 21 dni wcześniej; pracodawca musi go uwzględnić. Od tego czasu przez najwyżej
+      12 miesięcy nie może Cię zwolnić, chyba że firma upada, jest likwidowana albo dasz powód do
+      zwolnienia dyscyplinarnego. Praca na mniejszym etacie nie skraca urlopu wychowawczego.
+    basis: [KP art. 186^7, KP art. 186^8, KP art. 189^1]
+    questions:
+      - Czy mogę przejść na część etatu, bo mam małe dziecko?
+      - Zmniejszenie etatu zamiast urlopu wychowawczego
+      - Chcę wrócić po macierzyńskim na pół etatu
+      - Czy pracodawca musi zgodzić się na obniżenie etatu dla rodzica?
+      - Na jak długo mogę zmniejszyć etat z powodu dziecka?
+      - Czy na obniżonym etacie jestem chroniona przed zwolnieniem?
+      - Obniżenie wymiaru czasu pracy dla matki małego dziecka
+      - Siedem ósmych etatu po powrocie z urlopu, czy to możliwe?
+
+  - id: zasilek-macierzynski
+    title: Wysokość zasiłku macierzyńskiego
+    scope: ile procent podstawy dostaje się na macierzyńskim, rodzicielskim i ojcowskim
+    answer: >-
+      Za urlop macierzyński i ojcowski zasiłek wynosi 100% podstawy, a za rodzicielski 70%. Jeśli
+      najpóźniej 21 dni po porodzie matka złoży wniosek o oba świadczenia naraz, dostaje 81,5% przez cały
+      ten czas. Za 9 tygodni przeznaczonych dla drugiego rodzica zawsze jest 70%.
+    basis: [ZASILKOWA art. 30a, ZASILKOWA art. 31]
+    questions:
+      - Ile pieniędzy dostanę na macierzyńskim?
+      - Ile procent pensji wynosi zasiłek na rodzicielskim?
+      - Kiedy zasiłek wynosi 81,5 procent?
+      - Lepiej wybrać 100 i 70 procent czy 81,5 procent?
+      - Jaki jest zasiłek za 9 tygodni dla ojca?
+      - W jakim terminie złożyć wniosek o zasiłek po porodzie?
+      - Wysokość świadczenia w czasie urlopu macierzyńskiego
+      - Czy na rodzicielskim dostaję pełną wypłatę?
+
+  - id: karmienie-piersia
+    title: Przerwy na karmienie piersią
+    scope: długość i liczba przerw, łączenie ich, praca na część etatu
+    answer: >-
+      Karmiąc piersią, masz dwie przerwy po 30 minut wliczane do czasu pracy, a przy więcej niż jednym
+      dziecku dwie po 45 minut. Na Twój wniosek można je połączyć. Jeśli pracujesz do 6 godzin dziennie,
+      masz jedną przerwę, a przy pracy krótszej niż 4 godziny nie ma jej wcale. Przepis nie podaje wieku
+      dziecka, do którego przerwy przysługują.
+    basis: [KP art. 187]
+    questions:
+      - Czy przysługują mi przerwy na karmienie piersią?
+      - Ile trwa przerwa na karmienie?
+      - Czy mogę połączyć przerwy na karmienie?
+      - Pracuję 6 godzin i karmię piersią, ile mam przerw?
+      - Jak długo po powrocie do pracy mam przerwy na karmienie?
+      - Karmię bliźnięta, czy przerwy są dłuższe?
+      - Czy przerwa na karmienie wlicza się do czasu pracy?
+      - Krótszy dzień pracy dla matki karmiącej
+
+  - id: rodzic-nadgodziny
+    title: Nadgodziny, noce i wyjazdy rodzica małego dziecka
+    scope: rodzic dziecka do 8 lat i zgoda na nadgodziny, nocki, delegacje; dziecko do 4 lat i długie zmiany
+    answer: >-
+      Rodzic dziecka do 8 lat pracuje w nadgodzinach, w nocy i wyjeżdża służbowo tylko wtedy, gdy się na
+      to zgodzi. Rodzic dziecka do 4 lat nie musi też godzić się na pracę dłuższą niż 8 godzin dziennie
+      i nie traci przez to wynagrodzenia. Gdy oboje rodzice pracują na umowie o pracę, z tych uprawnień
+      korzysta jedno z nich.
+    basis: [KP art. 178 § 2, KP art. 148, KP art. 189^1]
+    questions:
+      - Mam małe dziecko, czy muszę pracować w nadgodzinach?
+      - Czy rodzica można wysłać w delegację bez jego zgody?
+      - Praca w nocy a dziecko w wieku przedszkolnym
+      - Do jakiego wieku dziecka mogę odmówić nadgodzin?
+      - Czy mama trzylatka może odmówić dwunastogodzinnej zmiany?
+      - Czy ojciec też może nie zgodzić się na nocki?
+      - Zgoda rodzica na pracę w godzinach nadliczbowych
+      - Czy wyjazd służbowy przy pięcioletnim dziecku jest obowiązkowy?
+
+  - id: elastyczna-organizacja
+    title: Elastyczna organizacja pracy dla rodzica
+    scope: wniosek rodzica dziecka do 8 lat o pracę zdalną, ruchome godziny, krótszy tydzień; pracodawca może odmówić
+    answer: >-
+      Rodzic dziecka do 8 lat może wnioskować o elastyczną organizację pracy, na przykład o pracę zdalną,
+      ruchome godziny, indywidualny rozkład, krótszy tydzień albo mniejszy etat. Wniosek z powodem
+      i okresem złóż co najmniej 21 dni wcześniej. Pracodawca odpowiada w ciągu 7 dni; może odmówić, ale
+      musi podać przyczynę. Sam wniosek nie może być powodem zwolnienia.
+    basis: [KP art. 188^1]
+    questions:
+      - Co to jest elastyczna organizacja pracy dla rodziców?
+      - Czy rodzic może poprosić o ruchome godziny pracy?
+      - Jak złożyć wniosek o elastyczny czas pracy z powodu dziecka?
+      - Czy pracodawca może odmówić rodzicowi elastycznych godzin?
+      - Chcę zaczynać później, bo odwożę dziecko do przedszkola
+      - Ile czasu ma firma na odpowiedź w sprawie elastycznej pracy?
+      - Krótszy tydzień pracy dla rodzica małego dziecka
+      - Czy wniosek rodzica o inne godziny może być powodem zwolnienia?

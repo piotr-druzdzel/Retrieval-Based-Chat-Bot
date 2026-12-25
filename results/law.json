@@ -1,0 +1,139 @@
+{
+ "act": "Kodeks pracy",
+ "from": "2025-02-07",
+ "to": "2026-11-18",
+ "cited_articles": 121,
+ "amending_acts": [
+  "DU/2024/1871",
+  "DU/2025/1423",
+  "DU/2025/1661",
+  "DU/2025/807",
+  "DU/2026/1046",
+  "DU/2026/25",
+  "DU/2026/473"
+ ],
+ "changed": {
+  "art. 22^2": {
+   "entries": [
+    "monitoring"
+   ],
+   "amended_by": [
+    "DU/2026/25"
+   ]
+  },
+  "art. 67^20": {
+   "entries": [
+    "praca-zdalna-zasady"
+   ],
+   "amended_by": [
+    "DU/2025/1661"
+   ]
+  },
+  "art. 94": {
+   "entries": [
+    "odejscie-natychmiast"
+   ],
+   "amended_by": [
+    "DU/2026/1046"
+   ]
+  },
+  "art. 94^3": {
+   "entries": [
+    "mobbing"
+   ],
+   "amended_by": [
+    "DU/2026/1046"
+   ]
+  },
+  "art. 104^1": {
+   "entries": [
+    "praca-nocna"
+   ],
+   "amended_by": [
+    "DU/2026/1046"
+   ]
+  },
+  "art. 129": {
+   "entries": [
+    "norma-czasu-pracy",
+    "grafik"
+   ],
+   "amended_by": [
+    "DU/2026/25"
+   ]
+  },
+  "art. 151": {
+   "entries": [
+    "nadgodziny-limit",
+    "wyjscie-prywatne"
+   ],
+   "amended_by": [
+    "DU/2026/25"
+   ]
+  },
+  "art. 151^2": {
+   "entries": [
+    "nadgodziny-dodatek",
+    "nadgodziny-czas-wolny"
+   ],
+   "amended_by": [
+    "DU/2026/25"
+   ]
+  },
+  "art. 151^7": {
+   "entries": [
+    "praca-nocna"
+   ],
+   "amended_by": [
+    "DU/2025/1661",
+    "DU/2026/25"
+   ]
+  },
+  "art. 171": {
+   "entries": [
+    "urlop-ekwiwalent",
+    "urlop-w-wypowiedzeniu"
+   ],
+   "amended_by": [
+    "DU/2026/25"
+   ]
+  },
+  "art. 174": {
+   "entries": [
+    "urlop-bezplatny"
+   ],
+   "amended_by": [
+    "DU/2024/1871",
+    "DU/2026/25"
+   ]
+  },
+  "art. 177": {
+   "entries": [
+    "ciaza-ochrona"
+   ],
+   "amended_by": [
+    "DU/2024/1871"
+   ]
+  },
+  "art. 302^1": {
+   "entries": [
+    "wypowiedzenie-okres",
+    "odprawa-zwolnienie",
+    "urlop-staz"
+   ],
+   "amended_by": [
+    "DU/2025/1423"
+   ]
+  },
+  "art. 302^2": {
+   "entries": [
+    "urlop-staz"
+   ],
+   "amended_by": [
+    "DU/2025/1423"
+   ]
+  }
+ },
+ "acts": 21,
+ "all_cited_articles": 198
+}

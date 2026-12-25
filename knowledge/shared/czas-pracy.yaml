@@ -1,0 +1,253 @@
+category: Czas pracy
+entries:
+  - id: norma-czasu-pracy
+    title: Ile godzin się pracuje (norma czasu pracy)
+    scope: 8 godzin dziennie, 40 tygodniowo, okres rozliczeniowy, liczba godzin w miesiącu
+    answer: >-
+      Podstawowa norma to 8 godzin na dobę i przeciętnie 40 godzin w pięciodniowym tygodniu, liczona
+      w okresie rozliczeniowym do 4 miesięcy (w uzasadnionych przypadkach do 12). Liczbę godzin
+      w okresie oblicza się tak: 40 godzin za każdy pełny tydzień, 8 godzin za każdy pozostały dzień od
+      poniedziałku do piątku i minus 8 godzin za każde święto w innym dniu niż niedziela. W systemie
+      równoważnym zmiana może trwać do 12 godzin.
+    basis: [KP art. 129, KP art. 130, KP art. 135 § 1]
+    questions:
+      - Ile godzin dziennie mam pracować?
+      - Jaka jest norma czasu pracy?
+      - Ile godzin tygodniowo pracuje się na pełnym etacie?
+      - Jak obliczyć liczbę godzin do przepracowania w miesiącu?
+      - Co to jest okres rozliczeniowy?
+      - Czy zmiana może trwać 12 godzin?
+      - Jaki jest wymiar czasu pracy w danym miesiącu?
+      - Co oznacza przeciętnie 40 godzin w tygodniu?
+
+  - id: przerwa-w-pracy
+    title: Przerwa w ciągu dnia pracy
+    scope: 15 minut, dodatkowe przerwy przy dłuższej zmianie, niepłatna przerwa na obiad
+    answer: >-
+      Jeśli danego dnia pracujesz co najmniej 6 godzin, masz prawo do przerwy trwającej co najmniej
+      15 minut, wliczanej do czasu pracy. Przy pracy dłuższej niż 9 godzin dochodzi druga taka przerwa,
+      a przy dłuższej niż 16 godzin trzecia. Firma może też wprowadzić jedną przerwę do 60 minut na
+      posiłek lub sprawy osobiste, która nie wlicza się do czasu pracy.
+    basis: [KP art. 134, KP art. 141]
+    questions:
+      - Ile trwa przerwa w pracy?
+      - Czy przerwa wlicza się do czasu pracy?
+      - Po ilu godzinach należy się przerwa?
+      - Pracuję po 12 godzin, ile mam przerw?
+      - Czy przerwa na obiad jest płatna?
+      - Czy przy sześciu godzinach pracy mam przerwę?
+      - Piętnaście minut przerwy śniadaniowej
+      - Czy firma może wprowadzić godzinną przerwę na lunch?
+
+  - id: nadgodziny-dodatek
+    title: Ile płacą za nadgodziny
+    scope: dodatek 50 albo 100 procent za godziny nadliczbowe
+    answer: >-
+      Za nadgodziny dostajesz zwykłe wynagrodzenie i dodatek. Dodatek wynosi 100% za nadgodziny w nocy,
+      w niedziele i święta, które nie są dla Ciebie dniami pracy, w dniu wolnym oddanym za pracę w
+      niedzielę lub święto oraz za przekroczenie przeciętnej normy tygodniowej. W pozostałych
+      przypadkach wynosi 50%. Dodatku nie ma, jeśli za nadgodziny dostajesz czas wolny. Co do zasady nie
+      dotyczy to osób zarządzających firmą i kierowników wydzielonych działów.
+    basis: [KP art. 151^1, KP art. 151^2 § 3, KP art. 151^4]
+    questions:
+      - Ile płacą za nadgodziny?
+      - Kiedy za nadgodziny należy się 100 procent, a kiedy 50?
+      - Jak liczy się dodatek za godziny nadliczbowe?
+      - Zostałem dwie godziny dłużej, ile dostanę?
+      - Czy nadgodziny w nocy są lepiej płatne?
+      - Stawka za nadgodziny w niedzielę
+      - Czy za pracę po godzinach należy się dodatkowe wynagrodzenie?
+      - Dodatek za przekroczenie normy tygodniowej
+
+  - id: nadgodziny-czas-wolny
+    title: Czas wolny za nadgodziny
+    scope: odbiór nadgodzin zamiast pieniędzy, godzina za godzinę albo półtorej
+    answer: >-
+      Zamiast dodatku za nadgodziny możesz dostać czas wolny. Jeśli złożysz wniosek i pracodawca się
+      zgodzi, jest to tyle samo godzin, ile wyszło nadgodzin. Gdy o czasie wolnym decyduje sam
+      pracodawca, musi dać półtorej godziny za każdą nadgodzinę, najpóźniej do końca okresu
+      rozliczeniowego, i nie może przez to obniżyć pensji za pełny miesiąc.
+    basis: [KP art. 151^2]
+    questions:
+      - Czy mogę odebrać nadgodziny jako czas wolny?
+      - Ile wolnego dostanę za jedną nadgodzinę?
+      - Kiedy za nadgodzinę należy się półtorej godziny wolnego?
+      - Czy pracodawca może oddać nadgodziny w czasie wolnym bez mojej zgody?
+      - Odbiór nadgodzin godzina za godzinę
+      - Wolę wolne zamiast pieniędzy za nadgodziny
+      - Do kiedy trzeba odebrać nadgodziny?
+      - Mam 10 nadgodzin do odebrania, ile to wolnego?
+
+  - id: nadgodziny-limit
+    title: Limit nadgodzin i odmowa
+    scope: ile nadgodzin wolno zlecić i czy można ich odmówić
+    answer: >-
+      Z powodu szczególnych potrzeb pracodawcy możesz przepracować najwyżej 150 nadgodzin w roku, chyba
+      że przepisy firmy lub umowa podają inny limit. Razem z nadgodzinami nie wolno przekroczyć średnio
+      48 godzin tygodniowo. Zgodne z prawem polecenie nadgodzin trzeba wykonać. Nie wolno ich zlecać
+      między innymi kobietom w ciąży, rodzicom dzieci do 8 lat bez ich zgody ani, co do zasady, osobom
+      z orzeczeniem o niepełnosprawności.
+    basis: [KP art. 151, KP art. 131 § 1, KP art. 100 § 1, KP art. 178, REHABILITACJA art. 15 ust. 3]
+    questions:
+      - Ile nadgodzin można przepracować w roku?
+      - Czy mogę odmówić pracy w nadgodzinach?
+      - Jaki jest limit godzin nadliczbowych?
+      - Czy szef może kazać mi zostać po godzinach?
+      - Ile godzin tygodniowo mogę pracować razem z nadgodzinami?
+      - Czy nadgodziny są obowiązkowe?
+      - Kto nie może pracować w nadgodzinach?
+      - Ciągle zostaję po godzinach, czy to zgodne z prawem?
+
+  - id: odpoczynek
+    title: Odpoczynek między zmianami
+    scope: 11 godzin na dobę i 35 godzin w tygodniu
+    answer: >-
+      Między jednym a drugim dniem pracy masz prawo do co najmniej 11 godzin nieprzerwanego odpoczynku,
+      a raz w tygodniu do co najmniej 35 godzin. Przy przejściu na inną zmianę odpoczynek tygodniowy może
+      być krótszy, ale nie krótszy niż 24 godziny. Wyjątki dotyczą akcji ratowniczych, awarii i osób
+      zarządzających firmą.
+    basis: [KP art. 132, KP art. 133]
+    questions:
+      - Ile godzin przerwy musi być między zmianami?
+      - Kończę o 22, a zaczynam o 6, czy tak można?
+      - Ile wynosi odpoczynek dobowy?
+      - Odpoczynek tygodniowy 35 godzin
+      - Czy po późnej zmianie mogę przyjść później do pracy?
+      - Minimalna przerwa między jednym a drugim dniem pracy
+      - Czy grafik może łamać 11 godzin odpoczynku?
+      - Czy przy przejściu na inną zmianę odpoczynek może być krótszy?
+
+  - id: praca-w-sobote
+    title: Praca w sobotę lub inny dzień wolny
+    scope: dzień wolny w zamian za pracę w dniu, który z grafiku był wolny
+    answer: >-
+      Jeśli na polecenie pracodawcy pracujesz w sobotę lub inny dzień, który z grafiku był dla Ciebie
+      wolny, dostajesz w zamian cały inny dzień wolny, nawet za kilka godzin pracy. Jego termin pracodawca
+      uzgadnia z Tobą, najpóźniej do końca okresu rozliczeniowego.
+    basis: [KP art. 151^3]
+    questions:
+      - Pracowałem w sobotę, co mi się należy?
+      - Czy za pracującą sobotę dostanę inny dzień wolny?
+      - Praca w dniu wolnym z grafiku
+      - Przyszedłem w sobotę na trzy godziny, czy należy się cały dzień wolny?
+      - Do kiedy oddać dzień wolny za sobotę?
+      - Czy za sobotę dostanę pieniądze zamiast dnia wolnego?
+      - Pracodawca wezwał mnie do pracy w wolną sobotę
+      - Rekompensata za pracę w sobotę
+
+  - id: praca-w-niedziele
+    title: Praca w niedziele i święta
+    scope: dzień wolny albo dodatek za pracę w niedzielę lub święto, wolna niedziela co 4 tygodnie
+    answer: >-
+      Za pracę w niedzielę dostajesz inny dzień wolny w ciągu 6 dni przed nią lub po niej, a gdy to
+      niemożliwe, do końca okresu rozliczeniowego. Za pracę w święto dzień wolny przysługuje do końca
+      okresu rozliczeniowego. Dopiero gdy nie da się oddać dnia wolnego, należy się dodatek 100% za każdą
+      godzinę. Co najmniej raz na 4 tygodnie powinna Ci wypaść wolna niedziela. Praca w te dni jest
+      dozwolona tylko w przypadkach z ustawy, na przykład przy pracy zmianowej, w gastronomii
+      i transporcie.
+    basis: [KP art. 151^10, KP art. 151^11, KP art. 151^12]
+    questions:
+      - Co mi się należy za pracę w niedzielę?
+      - Czy za pracę w święto dostanę dzień wolny?
+      - Kiedy odebrać dzień wolny za niedzielę?
+      - Ile płacą za pracę w święto?
+      - Czy co czwarta niedziela musi być wolna?
+      - Kiedy praca w niedzielę jest dozwolona?
+      - Pracuję w Nowy Rok, co dostanę w zamian?
+      - Czy pracodawca może kazać mi pracować w święta?
+
+  - id: praca-nocna
+    title: Dodatek za pracę w nocy
+    scope: jakie godziny to noc i ile wynosi dodatek
+    answer: >-
+      Pora nocna to 8 godzin między 21:00 a 7:00; dokładne godziny podaje regulamin pracy. Za każdą
+      godzinę w nocy dostajesz dodatek: 20% stawki godzinowej wynikającej z płacy minimalnej. To około
+      5,20-6,00 zł za godzinę w 2026 r. i 5,60-6,90 zł w 2027 r., zależnie od liczby godzin pracy w
+      miesiącu. Przy pracach szczególnie niebezpiecznych lub wymagających dużego wysiłku w nocy pracuje
+      się najwyżej 8 godzin.
+    basis: [KP art. 151^7, KP art. 151^8 § 1, KP art. 104^1 § 1, STAWKI-2026 § 1, STAWKI-2027 § 1]
+    questions:
+      - Ile wynosi dodatek za pracę w nocy?
+      - Od której do której jest pora nocna?
+      - Jak obliczyć dodatek nocny?
+      - Pracuję na nocnej zmianie, jaki mam dodatek?
+      - Ile dopłacają za godzinę pracy w nocy?
+      - Czy noc to czas od 22 do 6?
+      - Czy za nocki należą się dodatkowe pieniądze?
+      - Ile godzin można pracować w nocy?
+
+  - id: swieto-w-sobote
+    title: Święto w sobotę
+    scope: dodatkowy dzień wolny, gdy święto wypada w sobotę
+    answer: >-
+      Gdy święto wypada w sobotę, należy się za nie inny dzień wolny. Każde święto w innym dniu niż
+      niedziela zmniejsza bowiem liczbę godzin do przepracowania w okresie rozliczeniowym o 8. Termin tego
+      wolnego dnia wynika z grafiku, który układa pracodawca. Za święto w niedzielę dnia wolnego się nie
+      oddaje.
+    basis: [KP art. 130 § 2, DNI-WOLNE art. 1]
+    questions:
+      - Święto wypada w sobotę, czy dostanę dzień wolny?
+      - Czy za święto w sobotę należy się dodatkowe wolne?
+      - Kto wybiera termin wolnego za święto w sobotę?
+      - Święto przypada w niedzielę, czy odbiorę dzień wolny?
+      - Dzień wolny za 15 sierpnia w sobotę
+      - Do kiedy trzeba odebrać wolne za sobotnie święto?
+      - Dlaczego święto w sobotę obniża wymiar czasu pracy?
+      - Czy firma musi oddać dzień za święto w sobotę?
+
+  - id: dni-swiateczne
+    title: Które dni są ustawowo wolne
+    scope: lista świąt, Wigilia, 2 maja, Wielki Piątek
+    answer: >-
+      Ustawowo wolne są niedziele oraz 1 i 6 stycznia, oba dni Wielkanocy, 1 i 3 maja, Zielone Świątki,
+      Boże Ciało, 15 sierpnia, 1 i 11 listopada oraz 24, 25 i 26 grudnia. Wigilia jest więc dniem wolnym.
+      Wielki Piątek i 2 maja to zwykłe dni pracy.
+    basis: [DNI-WOLNE art. 1]
+    questions:
+      - Które święta są dniami wolnymi od pracy?
+      - Czy Wigilia jest wolna?
+      - Czy 2 maja trzeba iść do pracy?
+      - Lista dni ustawowo wolnych
+      - Czy w Wielki Piątek pracujemy?
+      - Czy Trzech Króli to dzień wolny?
+      - Jakie dni są wolne w maju?
+      - Czy na 24 grudnia trzeba brać urlop?
+
+  - id: wyjscie-prywatne
+    title: Wyjście prywatne w godzinach pracy
+    scope: kilka godzin na sprawę osobistą, odpracowanie, wynagrodzenie
+    answer: >-
+      Na Twój pisemny lub elektroniczny wniosek pracodawca może zwolnić Cię z części dnia na załatwienie
+      prywatnej sprawy, na przykład w urzędzie albo u lekarza. Możecie ustalić, że odpracujesz ten czas;
+      nie są to wtedy nadgodziny, ale nie wolno przez to skrócić odpoczynku: 11 godzin na dobę i 35 w
+      tygodniu. Za nieodpracowane godziny nie ma wynagrodzenia. Płatne zwolnienie na badania mają
+      kobiety w ciąży oraz osoby ze znacznym lub umiarkowanym stopniem niepełnosprawności, jeśli nie da
+      się ich zrobić poza godzinami pracy.
+    basis: [KP art. 151 § 2^1, KP art. 80, KP art. 185 § 2, REHABILITACJA art. 20 ust. 1]
+    questions:
+      - Czy mogę wyjść z pracy na godzinę do lekarza?
+      - Jak działa wyjście prywatne?
+      - Muszę wyjść wcześniej w swojej sprawie, czy trzeba to odpracować?
+      - Czy odpracowanie prywatnego wyjścia to nadgodziny?
+      - Czy za czas prywatnego wyjścia dostanę wynagrodzenie?
+      - Chcę załatwić sprawę w urzędzie w godzinach pracy
+      - Wniosek o zwolnienie na kilka godzin w sprawach osobistych
+      - Wizyta u dentysty w czasie pracy
+
+  - id: grafik
+    title: Kiedy trzeba dostać grafik
+    scope: z jakim wyprzedzeniem i na jaki okres pracodawca podaje rozkład czasu pracy, wgląd w ewidencję godzin
+    answer: >-
+      Grafik powinien obejmować co najmniej miesiąc i trafić do Ciebie najpóźniej tydzień przed jego
+      rozpoczęciem, na papierze lub elektronicznie. Pracodawca nie musi go układać, gdy stałe godziny
+      wynikają z regulaminu lub umowy. Na żądanie musi pokazać Ci ewidencję Twojego czasu pracy.
+    basis: [KP art. 129 § 3-4, KP art. 149 § 1]
+    questions:
+      - Kiedy pracodawca musi podać grafik?
+      - Ile dni wcześniej powinienem dostać grafik?
+      - Na jaki okres układa się rozkład czasu pracy?
+      - Grafik dostaję z dnia na dzień, czy tak można?
+      - Nie znam swojego grafiku na przyszły miesiąc
+      - Czy mogę zobaczyć ewidencję swoich godzin?
+      - Czy zawsze musi być grafik?
+      - Jak sprawdzić, ile godzin mam zapisane?

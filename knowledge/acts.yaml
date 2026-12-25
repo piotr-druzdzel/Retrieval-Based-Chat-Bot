@@ -1,0 +1,86 @@
+# Every act cited in the knowledge base: its short code, its name and the address of its official text
+# in the ELI service of the Polish parliament. Dates, page numbers and fingerprints are in law.lock.json.
+KP:
+  name: Kodeks pracy
+  act: DU/1974/141
+  text: DU/1974/141/text/U/D19740141Lj.pdf
+ZASILKOWA:
+  name: ustawa o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa
+  act: DU/1999/636
+  text: DU/1999/636/text/U/D19990636Lj.pdf
+WYPADKOWA:
+  name: ustawa o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych
+  act: DU/2002/1673
+  text: DU/2002/1673/text/U/D20021673Lj.pdf
+EMERYTURY:
+  name: ustawa o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych
+  act: DU/1998/1118
+  text: DU/1998/1118/text/U/D19981118Lj.pdf
+MINIMALNE:
+  name: ustawa o minimalnym wynagrodzeniu za pracę
+  act: DU/2002/1679
+  text: DU/2002/1679/text/U/D20021679Lj.pdf
+DNI-WOLNE:
+  name: ustawa o dniach wolnych od pracy
+  act: DU/1951/28
+  text: DU/1951/28/text/U/D19510028Lj.pdf
+ZFSS:
+  name: ustawa o zakładowym funduszu świadczeń socjalnych
+  act: DU/1994/163
+  text: DU/1994/163/text/U/D19940163Lj.pdf
+ZWOLNIENIA:
+  name: ustawa o zwolnieniach grupowych
+  act: DU/2003/844
+  text: DU/2003/844/text/U/D20030844Lj.pdf
+PPK:
+  name: ustawa o pracowniczych planach kapitałowych
+  act: DU/2018/2215
+  text: DU/2018/2215/text/U/D20182215Lj.pdf
+KREW:
+  name: ustawa o publicznej służbie krwi
+  act: DU/1997/681
+  text: DU/1997/681/text/U/D19970681Lj.pdf
+REHABILITACJA:
+  name: ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych
+  act: DU/1997/776
+  text: DU/1997/776/text/U/D19970776Lj.pdf
+KOSZTY:
+  name: ustawa o kosztach sądowych w sprawach cywilnych
+  act: DU/2005/1398
+  text: DU/2005/1398/text/U/D20051398Lj.pdf
+PIT:
+  name: ustawa o podatku dochodowym od osób fizycznych
+  act: DU/1991/350
+  text: DU/1991/350/text/U/D19910350Lj.pdf
+KC:
+  name: Kodeks cywilny
+  act: DU/1964/93
+  text: DU/1964/93/text/U/D19640093Lj.pdf
+NIEOBECNOSCI:
+  name: rozporządzenie o usprawiedliwianiu nieobecności i zwolnieniach od pracy
+  act: DU/1996/281
+  text: DU/2014/1632/text/O/D20141632.pdf
+MONITORY:
+  name: rozporządzenie o pracy przy monitorach ekranowych
+  act: DU/1998/973
+  text: DU/2025/58/text/O/D20250058.pdf
+PODROZE:
+  name: rozporządzenie o należnościach z tytułu podróży służbowej
+  act: DU/2013/167
+  text: DU/2023/2190/text/O/D20232190.pdf
+STAWKI-2026:
+  name: rozporządzenie o płacy minimalnej w 2026 r.
+  act: DU/2025/1242
+  text: DU/2025/1242/text/O/D20251242.pdf
+STAWKI-2027:
+  name: rozporządzenie o płacy minimalnej w 2027 r.
+  act: DU/2026/1213
+  text: DU/2026/1213/text/O/D20261213.pdf
+STAZ-2025:
+  name: ustawa z 26 września 2025 r. zmieniająca Kodeks pracy (zlecenia i działalność w stażu pracy)
+  act: DU/2025/1423
+  text: DU/2025/1423/text/T/D20251423L.pdf
+MOBBING-2026:
+  name: ustawa z 19 czerwca 2026 r. zmieniająca Kodeks pracy (mobbing)
+  act: DU/2026/1046
+  text: DU/2026/1046/text/T/D20261046L.pdf

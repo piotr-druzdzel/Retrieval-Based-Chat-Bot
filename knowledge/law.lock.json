@@ -1,0 +1,941 @@
+{
+ "KP": {
+  "changed": "2026-11-18T08:19:13",
+  "date": "2026-11-18",
+  "journal": "Dz.U. z 2026 r. poz. 1245",
+  "provisions": {
+   "art. 22^2": {
+    "page": 20,
+    "sha256": "7d230bc6a4635404"
+   },
+   "art. 22^3": {
+    "page": 21,
+    "sha256": "00d0b26c86f3a5cb"
+   },
+   "art. 25": {
+    "page": 24,
+    "sha256": "9719634eac02888e"
+   },
+   "art. 25^1": {
+    "page": 24,
+    "sha256": "35a45b490679fae9"
+   },
+   "art. 26^1": {
+    "page": 25,
+    "sha256": "c81ab669c8589815"
+   },
+   "art. 29^4": {
+    "page": 30,
+    "sha256": "e39b5d95cb72f5e7"
+   },
+   "art. 30": {
+    "page": 31,
+    "sha256": "10dbdf26b3c59520"
+   },
+   "art. 34": {
+    "page": 32,
+    "sha256": "74e703818ac6c5bb"
+   },
+   "art. 36": {
+    "page": 32,
+    "sha256": "741b677b8c90f919"
+   },
+   "art. 36^2": {
+    "page": 33,
+    "sha256": "f3ae736304f14c72"
+   },
+   "art. 37": {
+    "page": 33,
+    "sha256": "97cc3eba793156a1"
+   },
+   "art. 39": {
+    "page": 34,
+    "sha256": "83c6f1b56d9b31e1"
+   },
+   "art. 41": {
+    "page": 34,
+    "sha256": "bfc434474ceae6d8"
+   },
+   "art. 41^1": {
+    "page": 34,
+    "sha256": "debacd52ffbdee0a"
+   },
+   "art. 42": {
+    "page": 35,
+    "sha256": "5b07101a51ee2470"
+   },
+   "art. 45": {
+    "page": 36,
+    "sha256": "2ee2c968dd86e309"
+   },
+   "art. 47^1": {
+    "page": 36,
+    "sha256": "df53919e6353baf4"
+   },
+   "art. 52": {
+    "page": 38,
+    "sha256": "1a68b8cc3d0f85b0"
+   },
+   "art. 53": {
+    "page": 38,
+    "sha256": "10c4af6f83d03916"
+   },
+   "art. 55": {
+    "page": 39,
+    "sha256": "d869226cc5e2c626"
+   },
+   "art. 61^1": {
+    "page": 41,
+    "sha256": "105313250554d981"
+   },
+   "art. 67^18": {
+    "page": 44,
+    "sha256": "e1b245856e3e5e08"
+   },
+   "art. 67^19": {
+    "page": 44,
+    "sha256": "2109f4de13255888"
+   },
+   "art. 67^20": {
+    "page": 45,
+    "sha256": "a92525a2a02c823d"
+   },
+   "art. 67^22": {
+    "page": 47,
+    "sha256": "365afe98580df2cc"
+   },
+   "art. 67^23": {
+    "page": 48,
+    "sha256": "20bae7e361db586d"
+   },
+   "art. 67^24": {
+    "page": 48,
+    "sha256": "8c9c9f655153a585"
+   },
+   "art. 67^25": {
+    "page": 49,
+    "sha256": "a290a99717cad53d"
+   },
+   "art. 67^33": {
+    "page": 52,
+    "sha256": "2a5fe30d42db3b4f"
+   },
+   "art. 77^5": {
+    "page": 57,
+    "sha256": "b7ebd6f749b7faeb"
+   },
+   "art. 80": {
+    "page": 59,
+    "sha256": "652e3e9803da81ec"
+   },
+   "art. 85": {
+    "page": 60,
+    "sha256": "8e74d682649564df"
+   },
+   "art. 86": {
+    "page": 60,
+    "sha256": "5bc772769e09c643"
+   },
+   "art. 87": {
+    "page": 61,
+    "sha256": "1c84bba75e03b3fb"
+   },
+   "art. 87^1": {
+    "page": 62,
+    "sha256": "8c3e68a6c151e694"
+   },
+   "art. 91": {
+    "page": 63,
+    "sha256": "c08c0b874da4f372"
+   },
+   "art. 92": {
+    "page": 63,
+    "sha256": "4169f2f84a629a38"
+   },
+   "art. 94": {
+    "page": 65,
+    "sha256": "2f537aeff907d82e"
+   },
+   "art. 94^3": {
+    "page": 67,
+    "sha256": "b65f669618ff4393"
+   },
+   "art. 97": {
+    "page": 72,
+    "sha256": "0d739f41935975cd"
+   },
+   "art. 99": {
+    "page": 74,
+    "sha256": "ee809fddda1f07f3"
+   },
+   "art. 100": {
+    "page": 74,
+    "sha256": "9b565777dd1f0fbe"
+   },
+   "art. 101^1": {
+    "page": 74,
+    "sha256": "ed1723566c4d4a4d"
+   },
+   "art. 104^1": {
+    "page": 78,
+    "sha256": "d2b2d3700d52bef4"
+   },
+   "art. 108": {
+    "page": 79,
+    "sha256": "b5500c1e634c6357"
+   },
+   "art. 109": {
+    "page": 80,
+    "sha256": "71c5016341017c96"
+   },
+   "art. 112": {
+    "page": 80,
+    "sha256": "6547dd1c79bb15c2"
+   },
+   "art. 113": {
+    "page": 81,
+    "sha256": "39ab1eff1caa8e2d"
+   },
+   "art. 129": {
+    "page": 84,
+    "sha256": "cc7b3babe1fe09d1"
+   },
+   "art. 130": {
+    "page": 85,
+    "sha256": "90fafa6fe3ea4959"
+   },
+   "art. 131": {
+    "page": 86,
+    "sha256": "9b0977ac54cd99da"
+   },
+   "art. 132": {
+    "page": 86,
+    "sha256": "39c7c09f907f1f00"
+   },
+   "art. 133": {
+    "page": 86,
+    "sha256": "b75aa0e673ec9d91"
+   },
+   "art. 134": {
+    "page": 87,
+    "sha256": "bc1306e74d211d81"
+   },
+   "art. 135": {
+    "page": 87,
+    "sha256": "70c470cda7ed27d1"
+   },
+   "art. 141": {
+    "page": 90,
+    "sha256": "f8706740928e28e0"
+   },
+   "art. 142^1": {
+    "page": 90,
+    "sha256": "d7e1a27d8462d542"
+   },
+   "art. 148": {
+    "page": 92,
+    "sha256": "8ce42b25393b9a28"
+   },
+   "art. 148^1": {
+    "page": 92,
+    "sha256": "3b846deff6b433d5"
+   },
+   "art. 149": {
+    "page": 93,
+    "sha256": "b706a0cdf3ceda6d"
+   },
+   "art. 151": {
+    "page": 94,
+    "sha256": "1a813810684b3df2"
+   },
+   "art. 151^1": {
+    "page": 95,
+    "sha256": "6cd37dda4c518a8d"
+   },
+   "art. 151^2": {
+    "page": 95,
+    "sha256": "fbfa248a97df6629"
+   },
+   "art. 151^3": {
+    "page": 96,
+    "sha256": "481fb9ccd1a6d106"
+   },
+   "art. 151^4": {
+    "page": 96,
+    "sha256": "c4457f7171e884a1"
+   },
+   "art. 151^7": {
+    "page": 97,
+    "sha256": "18e5a2566c0f86d2"
+   },
+   "art. 151^8": {
+    "page": 98,
+    "sha256": "914be517c39e7ac6"
+   },
+   "art. 151^10": {
+    "page": 98,
+    "sha256": "048c705211edafcf"
+   },
+   "art. 151^11": {
+    "page": 99,
+    "sha256": "43094beed8f6da69"
+   },
+   "art. 151^12": {
+    "page": 100,
+    "sha256": "a9aec838228c5d12"
+   },
+   "art. 152": {
+    "page": 100,
+    "sha256": "cc286b8f583cb76c"
+   },
+   "art. 153": {
+    "page": 100,
+    "sha256": "2581ace4f1c19aef"
+   },
+   "art. 154": {
+    "page": 101,
+    "sha256": "5027bb9648a5bd59"
+   },
+   "art. 154^1": {
+    "page": 101,
+    "sha256": "4958a24f79d819c5"
+   },
+   "art. 154^2": {
+    "page": 101,
+    "sha256": "46d2668581a3b737"
+   },
+   "art. 155": {
+    "page": 101,
+    "sha256": "fc5da0a5173d2fed"
+   },
+   "art. 155^1": {
+    "page": 102,
+    "sha256": "a062777fcf5c850e"
+   },
+   "art. 155^2a": {
+    "page": 103,
+    "sha256": "4a3604b0e9c8edfc"
+   },
+   "art. 155^3": {
+    "page": 103,
+    "sha256": "e473e19dd3c575da"
+   },
+   "art. 163": {
+    "page": 104,
+    "sha256": "43ff2d35954afc6e"
+   },
+   "art. 164": {
+    "page": 104,
+    "sha256": "65e90385201e43f2"
+   },
+   "art. 165": {
+    "page": 105,
+    "sha256": "c4ba7a003597cb4d"
+   },
+   "art. 166": {
+    "page": 105,
+    "sha256": "16f4579493e60a77"
+   },
+   "art. 167^1": {
+    "page": 105,
+    "sha256": "d21ab48e4730d92c"
+   },
+   "art. 167^2": {
+    "page": 105,
+    "sha256": "2c12a6c2157ecd75"
+   },
+   "art. 167^3": {
+    "page": 106,
+    "sha256": "bef96bf346abe999"
+   },
+   "art. 168": {
+    "page": 106,
+    "sha256": "99de113b27b731e8"
+   },
+   "art. 171": {
+    "page": 106,
+    "sha256": "e20e17145258ca18"
+   },
+   "art. 173^1": {
+    "page": 107,
+    "sha256": "8c40cddd21246df7"
+   },
+   "art. 173^2": {
+    "page": 108,
+    "sha256": "ace37696bc9d7cbb"
+   },
+   "art. 174": {
+    "page": 108,
+    "sha256": "ace3b54839940427"
+   },
+   "art. 177": {
+    "page": 109,
+    "sha256": "9fdf710b1d152f25"
+   },
+   "art. 178": {
+    "page": 111,
+    "sha256": "90e2a568f258fd54"
+   },
+   "art. 178^1": {
+    "page": 111,
+    "sha256": "13770686caa7fb45"
+   },
+   "art. 179": {
+    "page": 111,
+    "sha256": "3229996492f326fd"
+   },
+   "art. 180": {
+    "page": 112,
+    "sha256": "280c970dfdc85c5d"
+   },
+   "art. 180^2": {
+    "page": 116,
+    "sha256": "b5a207b83ec1660c"
+   },
+   "art. 182^1a": {
+    "page": 118,
+    "sha256": "8ea53d6de2364f68"
+   },
+   "art. 182^1c": {
+    "page": 119,
+    "sha256": "c9a30bd82f52a51c"
+   },
+   "art. 182^1d": {
+    "page": 119,
+    "sha256": "bc3de48d20518914"
+   },
+   "art. 182^1g": {
+    "page": 121,
+    "sha256": "fb509e713ebe96d5"
+   },
+   "art. 182^3": {
+    "page": 121,
+    "sha256": "0aabde6bf56b971a"
+   },
+   "art. 185": {
+    "page": 125,
+    "sha256": "f9debe68a92a90c1"
+   },
+   "art. 186": {
+    "page": 125,
+    "sha256": "e584dccb7bb04182"
+   },
+   "art. 186^2": {
+    "page": 126,
+    "sha256": "19d5ba9e8e9cfb96"
+   },
+   "art. 186^3": {
+    "page": 127,
+    "sha256": "77169751ea965f9c"
+   },
+   "art. 186^7": {
+    "page": 127,
+    "sha256": "e566b20a84ececf9"
+   },
+   "art. 186^8": {
+    "page": 128,
+    "sha256": "62c2e5f5dc945f72"
+   },
+   "art. 187": {
+    "page": 129,
+    "sha256": "0c995eac77c95da6"
+   },
+   "art. 188": {
+    "page": 129,
+    "sha256": "3530f90505489941"
+   },
+   "art. 188^1": {
+    "page": 130,
+    "sha256": "11aecf26e695d180"
+   },
+   "art. 189^1": {
+    "page": 131,
+    "sha256": "248ceec5221b0d28"
+   },
+   "art. 211": {
+    "page": 142,
+    "sha256": "a641ee34d11e1b98"
+   },
+   "art. 229": {
+    "page": 149,
+    "sha256": "1e763086a38c61f9"
+   },
+   "art. 234": {
+    "page": 153,
+    "sha256": "97bf8a37afc4e00a"
+   },
+   "art. 242": {
+    "page": 163,
+    "sha256": "ca729e87b4844338"
+   },
+   "art. 264": {
+    "page": 166,
+    "sha256": "5b4765b763894d5a"
+   },
+   "art. 291": {
+    "page": 170,
+    "sha256": "7e3e88d0fffd7052"
+   },
+   "art. 300": {
+    "page": 173,
+    "sha256": "5019aa73296407f6"
+   },
+   "art. 302^1": {
+    "page": 173,
+    "sha256": "66f2f6588653f25a"
+   },
+   "art. 302^2": {
+    "page": 175,
+    "sha256": "e1f1114545d4a9a8"
+   }
+  }
+ },
+ "ZASILKOWA": {
+  "changed": "2026-12-21T00:00:00",
+  "date": "2026-09-16",
+  "journal": "Dz.U. z 2026 r. poz. 854",
+  "provisions": {
+   "art. 4": {
+    "page": 3,
+    "sha256": "62c112474d502ba0"
+   },
+   "art. 8": {
+    "page": 5,
+    "sha256": "df03ce7408b71cdb"
+   },
+   "art. 9": {
+    "page": 5,
+    "sha256": "91aef779553ae229"
+   },
+   "art. 11": {
+    "page": 5,
+    "sha256": "e1ea0484c7c20665"
+   },
+   "art. 12": {
+    "page": 6,
+    "sha256": "b109a42bbeacc175"
+   },
+   "art. 17": {
+    "page": 8,
+    "sha256": "714f5b222542a5bf"
+   },
+   "art. 18": {
+    "page": 9,
+    "sha256": "625722ea4405918e"
+   },
+   "art. 19": {
+    "page": 10,
+    "sha256": "5fc6342bf8e34f26"
+   },
+   "art. 30a": {
+    "page": 17,
+    "sha256": "2d9a24ff45d467f8"
+   },
+   "art. 31": {
+    "page": 18,
+    "sha256": "3f811611a21a3360"
+   },
+   "art. 32": {
+    "page": 19,
+    "sha256": "667f79022c5e6107"
+   },
+   "art. 33": {
+    "page": 21,
+    "sha256": "387835be8ec8aa1f"
+   },
+   "art. 34": {
+    "page": 22,
+    "sha256": "1e596f7996c8db93"
+   },
+   "art. 35": {
+    "page": 22,
+    "sha256": "fcab29e0e5783f1f"
+   },
+   "art. 55": {
+    "page": 33,
+    "sha256": "10183ed1f97a7e45"
+   },
+   "art. 55a": {
+    "page": 34,
+    "sha256": "c400131820aae141"
+   },
+   "art. 58": {
+    "page": 39,
+    "sha256": "700905431ac23f31"
+   },
+   "art. 59": {
+    "page": 42,
+    "sha256": "48dad6c80acf8422"
+   },
+   "art. 61": {
+    "page": 49,
+    "sha256": "8f0fe3ea49c486aa"
+   },
+   "art. 68": {
+    "page": 56,
+    "sha256": "a6d59f34cda9e965"
+   },
+   "art. 68c": {
+    "page": 58,
+    "sha256": "7f715b19619f7b88"
+   }
+  }
+ },
+ "WYPADKOWA": {
+  "changed": "2026-12-21T00:00:00",
+  "date": "2026-04-17",
+  "journal": "Dz.U. z 2025 r. poz. 1644",
+  "provisions": {
+   "art. 3": {
+    "page": 3,
+    "sha256": "7f8b836550995979"
+   },
+   "art. 8": {
+    "page": 9,
+    "sha256": "cc1d2bd0ec60fe45"
+   },
+   "art. 9": {
+    "page": 10,
+    "sha256": "8f6f727d3f1ba5f1"
+   }
+  }
+ },
+ "EMERYTURY": {
+  "changed": "2026-12-16T00:00:00",
+  "date": "2026-12-07",
+  "journal": "Dz.U. z 2026 r. poz. 1533",
+  "provisions": {
+   "art. 24": {
+    "page": 22,
+    "sha256": "07201dd6ae3849b0"
+   },
+   "art. 57b": {
+    "page": 46,
+    "sha256": "3f2e01e1bcbb11b9"
+   }
+  }
+ },
+ "MINIMALNE": {
+  "changed": "2026-09-15T00:00:00",
+  "date": "2024-12-16",
+  "journal": "Dz.U. z 2024 r. poz. 1773",
+  "provisions": {
+   "art. 6": {
+    "page": 6,
+    "sha256": "24201aeb59985d75"
+   },
+   "art. 8": {
+    "page": 7,
+    "sha256": "c57d3b17a8d7a708"
+   },
+   "art. 8a": {
+    "page": 7,
+    "sha256": "4f4187b1d269adfc"
+   }
+  }
+ },
+ "DNI-WOLNE": {
+  "changed": "2025-03-19T11:24:10",
+  "date": "2025-03-19",
+  "journal": "Dz.U. z 2025 r. poz. 296",
+  "provisions": {
+   "art. 1": {
+    "page": 1,
+    "sha256": "bc84bb5474da9cbd"
+   }
+  }
+ },
+ "ZFSS": {
+  "changed": "2026-09-16T12:00:02",
+  "date": "2026-09-16",
+  "journal": "Dz.U. z 2024 r. poz. 288",
+  "provisions": {
+   "art. 3": {
+    "page": 3,
+    "sha256": "f9d558b39ebc5948"
+   },
+   "art. 4": {
+    "page": 4,
+    "sha256": "be268f32972b4cfb"
+   },
+   "art. 8": {
+    "page": 10,
+    "sha256": "87d7242bf9f95034"
+   }
+  }
+ },
+ "ZWOLNIENIA": {
+  "changed": "2026-09-14T09:00:28",
+  "date": "2026-09-14",
+  "journal": "Dz.U. z 2026 r. poz. 1195",
+  "provisions": {
+   "art. 1": {
+    "page": 1,
+    "sha256": "174f4bca813a6f48"
+   },
+   "art. 8": {
+    "page": 7,
+    "sha256": "856154f295c22ada"
+   },
+   "art. 10": {
+    "page": 7,
+    "sha256": "81bdf5c4f2e3b51e"
+   }
+  }
+ },
+ "PPK": {
+  "changed": "2026-07-29T09:34:11",
+  "date": "2026-07-29",
+  "journal": "Dz.U. z 2026 r. poz. 192",
+  "provisions": {
+   "art. 15": {
+    "page": 22,
+    "sha256": "40e59c7b98d37628"
+   },
+   "art. 23": {
+    "page": 27,
+    "sha256": "86aa9e12a8b8f6d8"
+   },
+   "art. 26": {
+    "page": 31,
+    "sha256": "e4dce7551c40f441"
+   },
+   "art. 27": {
+    "page": 32,
+    "sha256": "9b9462ac84ca0175"
+   },
+   "art. 31": {
+    "page": 36,
+    "sha256": "b19662e2e26035b6"
+   },
+   "art. 32": {
+    "page": 37,
+    "sha256": "c2d1c2dc12a26c2a"
+   },
+   "art. 144": {
+    "page": 114,
+    "sha256": "a5ac32dd0441e93b"
+   }
+  }
+ },
+ "KREW": {
+  "changed": "2026-11-16T00:00:00",
+  "date": "2024-12-16",
+  "journal": "Dz.U. z 2024 r. poz. 1782",
+  "provisions": {
+   "art. 9": {
+    "page": 9,
+    "sha256": "77547b9ab563ce9e"
+   }
+  }
+ },
+ "REHABILITACJA": {
+  "changed": "2026-12-21T12:46:55",
+  "date": "2026-12-21",
+  "journal": "Dz.U. z 2026 r. poz. 884",
+  "provisions": {
+   "art. 1": {
+    "page": 1,
+    "sha256": "4ba5efd32d5ee254"
+   },
+   "art. 2a": {
+    "page": 3,
+    "sha256": "a52275a5241860a8"
+   },
+   "art. 15": {
+    "page": 45,
+    "sha256": "db5e3925f3b4d395"
+   },
+   "art. 16": {
+    "page": 45,
+    "sha256": "9321a0673b04b083"
+   },
+   "art. 17": {
+    "page": 46,
+    "sha256": "bba8ab8b64d1ee4c"
+   },
+   "art. 19": {
+    "page": 46,
+    "sha256": "3d03478514dc5b8a"
+   },
+   "art. 20": {
+    "page": 46,
+    "sha256": "fd5e0d871ae58126"
+   },
+   "art. 20c": {
+    "page": 49,
+    "sha256": "63ac8f780437799c"
+   }
+  }
+ },
+ "KOSZTY": {
+  "changed": "2026-11-09T10:19:03",
+  "date": "2026-11-09",
+  "journal": "Dz.U. z 2025 r. poz. 1228",
+  "provisions": {
+   "art. 35": {
+    "page": 15,
+    "sha256": "50bb0908ae207bca"
+   },
+   "art. 96": {
+    "page": 36,
+    "sha256": "f367dfc7def322c0"
+   }
+  }
+ },
+ "PIT": {
+  "changed": "2026-12-18T00:00:00",
+  "date": "2026-09-16",
+  "journal": "Dz.U. z 2026 r. poz. 592",
+  "provisions": {
+   "art. 39": {
+    "page": 340,
+    "sha256": "5ce400b82a137548"
+   },
+   "art. 42g": {
+    "page": 360,
+    "sha256": "f52ff1d24a9fea14"
+   }
+  }
+ },
+ "KC": {
+  "changed": "2026-11-03T09:49:18",
+  "date": "2026-11-03",
+  "journal": "Dz.U. z 2026 r. poz. 795",
+  "provisions": {
+   "art. 481": {
+    "page": 98,
+    "sha256": "a7cdeee174d21d09"
+   }
+  }
+ },
+ "NIEOBECNOSCI": {
+  "changed": "2014-12-31T12:25:45",
+  "date": "2014-11-24",
+  "journal": "Dz.U. z 2014 r. poz. 1632",
+  "provisions": {
+   "§ 2": {
+    "page": 2,
+    "sha256": "875fea47338f9a71"
+   },
+   "§ 3": {
+    "page": 2,
+    "sha256": "2cb7063e0c9ca72c"
+   },
+   "§ 12": {
+    "page": 4,
+    "sha256": "dad42cc11f8a9d80"
+   },
+   "§ 15": {
+    "page": 4,
+    "sha256": "5914742b5aa90e9e"
+   },
+   "§ 16": {
+    "page": 4,
+    "sha256": "4f4f9870b4a7b1fb"
+   }
+  }
+ },
+ "MONITORY": {
+  "changed": "2025-01-21T09:29:55",
+  "date": "2025-01-20",
+  "journal": "Dz.U. z 2025 r. poz. 58",
+  "provisions": {
+   "§ 2": {
+    "page": 2,
+    "sha256": "ab620fa169d46c36"
+   },
+   "§ 7": {
+    "page": 3,
+    "sha256": "9b4a841e2b93d7a4"
+   },
+   "§ 8": {
+    "page": 3,
+    "sha256": "0914c9254eb528d1"
+   }
+  }
+ },
+ "PODROZE": {
+  "changed": "2024-03-14T20:03:50",
+  "date": "2023-10-12",
+  "journal": "Dz.U. z 2023 r. poz. 2190",
+  "provisions": {
+   "§ 2": {
+    "page": 3,
+    "sha256": "56f91993e20abdba"
+   },
+   "§ 5": {
+    "page": 4,
+    "sha256": "8b06aa795d375c85"
+   },
+   "§ 7": {
+    "page": 4,
+    "sha256": "3aff6458ce187712"
+   },
+   "§ 8": {
+    "page": 4,
+    "sha256": "2875c47b9ab6810d"
+   }
+  }
+ },
+ "STAWKI-2026": {
+  "changed": "2025-09-16T10:48:18",
+  "date": "2025-09-15",
+  "journal": "Dz.U. z 2025 r. poz. 1242",
+  "provisions": {
+   "§ 1": {
+    "page": 1,
+    "sha256": "19e3a95f16b61c99"
+   },
+   "§ 2": {
+    "page": 1,
+    "sha256": "86cdd0c27d4716a3"
+   }
+  }
+ },
+ "STAWKI-2027": {
+  "changed": "2026-10-26T10:02:14",
+  "date": "2026-09-15",
+  "journal": "Dz.U. z 2026 r. poz. 1213",
+  "provisions": {
+   "§ 1": {
+    "page": 1,
+    "sha256": "ae197ef848a1243a"
+   },
+   "§ 2": {
+    "page": 1,
+    "sha256": "9a7257b7ac895036"
+   }
+  }
+ },
+ "STAZ-2025": {
+  "changed": "2025-10-24T09:15:24",
+  "date": "2025-10-21",
+  "journal": "Dz.U. z 2025 r. poz. 1423",
+  "provisions": {
+   "art. 5": {
+    "page": 2,
+    "sha256": "e4e8001a86efdec6"
+   },
+   "art. 9": {
+    "page": 3,
+    "sha256": "8ea09ea76b78c673"
+   }
+  }
+ },
+ "MOBBING-2026": {
+  "changed": "2026-10-26T10:02:14",
+  "date": "2026-08-04",
+  "journal": "Dz.U. z 2026 r. poz. 1046",
+  "provisions": {
+   "art. 3": {
+    "page": 4,
+    "sha256": "583c7066fd0a4829"
+   },
+   "art. 6": {
+    "page": 4,
+    "sha256": "3f6d7fdf0a5eb30e"
+   }
+  }
+ }
+}

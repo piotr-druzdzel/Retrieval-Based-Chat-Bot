@@ -1,0 +1,416 @@
+category: Urlopy i wolne dni
+entries:
+  - id: urlop-wymiar
+    title: Ile dni urlopu wypoczynkowego w roku
+    scope: 20 albo 26 dni przy pełnym etacie i od czego zależy ta liczba
+    answer: >-
+      Przy pełnym etacie masz 20 dni urlopu w roku, jeśli Twój staż urlopowy jest krótszy niż 10 lat,
+      a 26 dni, jeśli wynosi co najmniej 10 lat. Do stażu liczą się też poprzednie prace i ukończona
+      szkoła. Jeden dzień urlopu to 8 godzin.
+    basis: [KP art. 154 § 1, KP art. 154^1 § 1, KP art. 154^2 § 2, KP art. 155 § 1]
+    questions:
+      - Ile dni urlopu wypoczynkowego przysługuje mi w ciągu roku?
+      - Kiedy mam 20, a kiedy 26 dni urlopu?
+      - Jaki jest roczny wymiar urlopu na pełnym etacie?
+      - Od czego zależy liczba dni urlopu?
+      - Po ilu latach pracy dostanę 26 dni urlopu?
+      - Czy po dziesięciu latach stażu mam więcej urlopu?
+      - Ile wolnego w roku należy się pracownikowi na umowie o pracę?
+      - Kiedy zwiększy mi się wymiar urlopu?
+
+  - id: urlop-staz
+    title: Co wlicza się do stażu urlopowego
+    scope: szkoła, studia, poprzednie prace, zlecenia i własna działalność a liczba dni urlopu
+    answer: >-
+      Liczą się wszystkie wcześniejsze umowy o pracę, bez względu na przerwy między nimi, oraz ukończona
+      szkoła: zawodowa do 3 lat, średnia zawodowa do 5, liceum 4, policealna 6, wyższa 8 lat. Lat nauki
+      się nie sumuje, a z pracy i nauki w tym samym czasie liczy się tylko jedno. Od 2026 r. dochodzą
+      umowy zlecenia, umowy agencyjne i własna działalność ze składkami, które potwierdza zaświadczenie
+      z ZUS; zlecenia bez składek potwierdzasz innymi dokumentami. Jeśli 1 maja 2026 r. (w sektorze
+      publicznym 1 stycznia) pracowałeś już w tej firmie, masz na dostarczenie dokumentów 24 miesiące od
+      tego dnia.
+    basis: [KP art. 154^1 § 1, KP art. 155, KP art. 302^1, KP art. 302^2, STAZ-2025 art. 5, STAZ-2025 art. 9]
+    questions:
+      - Co wlicza się do stażu pracy przy urlopie?
+      - Czy studia wliczają się do lat potrzebnych do dłuższego urlopu?
+      - Ile lat do stażu daje szkoła średnia?
+      - Czy umowa zlecenie liczy się do stażu urlopowego?
+      - Czy lata prowadzenia własnej firmy doliczą mi do stażu pracy?
+      - Czy praca u poprzedniego pracodawcy liczy się do urlopu?
+      - Skąd wziąć zaświadczenie o okresach zlecenia do stażu?
+      - Czy przerwa między umowami zmniejsza staż urlopowy?
+
+  - id: urlop-pierwsza-praca
+    title: Urlop w pierwszym roku pierwszej pracy
+    scope: osoba, która zaczyna pracę po raz pierwszy w życiu; urlop narasta co miesiąc
+    answer: >-
+      W roku, w którym zaczynasz pracę po raz pierwszy w życiu, urlop narasta co miesiąc. Po każdym
+      miesiącu pracy dostajesz 1/12 rocznego wymiaru, czyli przy 20 dniach około 1,66 dnia. Od
+      1 stycznia następnego roku masz od razu prawo do całego rocznego urlopu.
+    basis: [KP art. 153]
+    questions:
+      - To moja pierwsza praca, kiedy mogę wziąć urlop?
+      - Jak nalicza się urlop w pierwszym roku pracy?
+      - Ile urlopu mam po miesiącu, jeśli wcześniej nigdzie nie pracowałem?
+      - Czy w pierwszej pracy dostaję od razu cały urlop?
+      - Dopiero zaczynam karierę zawodową, ile dni urlopu uzbieram do końca roku?
+      - Czy po trzech miesiącach pierwszej pracy mam już jakiś urlop?
+      - Od kiedy absolwent ma pełne 20 dni urlopu?
+      - Co znaczy jedna dwunasta urlopu za każdy miesiąc?
+
+  - id: urlop-niepelny-rok
+    title: Urlop przy zmianie pracy w ciągu roku
+    scope: urlop proporcjonalny, gdy ktoś przychodzi do firmy albo odchodzi z niej w trakcie roku
+    answer: >-
+      W roku, w którym zmieniasz pracę, urlop dzieli się między pracodawców. U każdego dostajesz 1/12
+      rocznego wymiaru za każdy miesiąc zatrudnienia w tym roku. Niepełny miesiąc i niepełny dzień
+      zaokrągla się w górę, ale gdy zmieniasz firmę w środku miesiąca, zalicza go tylko poprzednia.
+      Jeśli u poprzedniego pracodawcy wykorzystasz więcej, niż wynika z proporcji, nowy pracodawca da
+      odpowiednio mniej.
+    basis: [KP art. 155^1, KP art. 155^2a, KP art. 155^3 § 1]
+    questions:
+      - Zaczynam pracę w połowie roku, ile dni urlopu dostanę?
+      - Jak policzyć urlop proporcjonalny?
+      - Odchodzę w trakcie roku, ile urlopu mi przysługuje?
+      - Zmieniam pracodawcę w lipcu, jaki będę mieć urlop?
+      - Czy nowy pracodawca da mi cały urlop za ten rok?
+      - W poprzedniej firmie wykorzystałem cały urlop, ile dostanę w nowej?
+      - Ile urlopu mam za każdy miesiąc pracy po zmianie firmy?
+      - Umowa kończy mi się w maju, jaki mam wymiar urlopu?
+
+  - id: urlop-niepelny-etat
+    title: Urlop na część etatu
+    scope: pół etatu, trzy czwarte etatu i podobne; ile dni i jak je rozliczać w godzinach
+    answer: >-
+      Urlop liczy się proporcjonalnie do etatu, a niepełny dzień zaokrągla się w górę: na pół etatu to
+      10 albo 13 dni, na 3/4 etatu 15 albo 20 dni. Rozlicza się go w godzinach, po 8 godzin za dzień,
+      więc 10 dni to 80 godzin. Za dzień wolny schodzi z tej puli tyle godzin, ile masz wtedy w grafiku.
+    basis: [KP art. 154 § 2, KP art. 154^2]
+    questions:
+      - Pracuję na pół etatu, ile mam urlopu?
+      - Jak liczy się urlop przy niepełnym etacie?
+      - Ile dni urlopu przysługuje na trzy czwarte etatu?
+      - Czy na część etatu mam mniej urlopu?
+      - Pracuję trzy dni w tygodniu, jak rozliczyć urlop?
+      - Ile godzin urlopu mam przy połowie etatu?
+      - Jak zmieni się mój urlop, gdy przejdę na 1/2 etatu?
+      - Mam w grafiku po 4 godziny dziennie, ile godzin urlopu schodzi za dzień?
+
+  - id: urlop-na-zadanie
+    title: Urlop na żądanie
+    scope: 4 dni w roku zgłaszane najpóźniej w dniu rozpoczęcia
+    answer: >-
+      Pracodawca musi dać Ci na żądanie do 4 dni urlopu w roku, w terminie, który wskażesz. Zgłoś to
+      najpóźniej w dniu, w którym zaczyna się wolne. To część zwykłego urlopu, a nie dodatkowe dni,
+      a limit 4 dni jest wspólny dla kolejnych pracodawców w tym samym roku.
+    basis: [KP art. 167^2, KP art. 167^3]
+    questions:
+      - Jak wziąć urlop na żądanie?
+      - Ile dni urlopu na żądanie mam w roku?
+      - Do kiedy muszę zgłosić urlop na żądanie?
+      - Czy szef może odmówić urlopu na żądanie?
+      - Czy urlop na żądanie to dodatkowe dni?
+      - Potrzebuję urlopu już dziś, bez wcześniejszego planowania
+      - Chcę wziąć dzień urlopu z dnia na dzień, jak to zgłosić?
+      - Czy po zmianie pracy mam nowe cztery dni na żądanie?
+
+  - id: urlop-zalegly
+    title: Zaległy urlop z poprzedniego roku
+    scope: termin 30 września i czy niewykorzystany urlop przepada
+    answer: >-
+      Urlop niewykorzystany w danym roku pracodawca powinien Ci dać najpóźniej do 30 września
+      następnego roku. Po tym terminie urlop nie przepada od razu, bo roszczenia pracownicze
+      przedawniają się dopiero po 3 latach.
+    basis: [KP art. 168, KP art. 291 § 1]
+    questions:
+      - Do kiedy muszę wykorzystać zaległy urlop?
+      - Czy urlop z zeszłego roku przepada?
+      - Zostało mi 6 dni z ubiegłego roku, co z nimi?
+      - Co oznacza termin 30 września przy urlopie?
+      - Czy mogę przenieść urlop na następny rok?
+      - Nie zdążyłem wybrać całego urlopu w tym roku
+      - Kiedy przedawnia się prawo do urlopu?
+      - Jak długo ważny jest niewykorzystany urlop?
+
+  - id: urlop-termin
+    title: Termin urlopu, odmowa i przesunięcie
+    scope: kto ustala termin zwykłego urlopu, czy pracodawca może się nie zgodzić, przesunięcie już ustalonego urlopu
+    answer: >-
+      Termin zwykłego urlopu ustala pracodawca, w planie urlopów albo po porozumieniu z Tobą. Bierze pod
+      uwagę Twój wniosek i potrzeby firmy, więc na konkretny termin może się nie zgodzić; nie może
+      jednak odmówić urlopu bezpośrednio po macierzyńskim, rodzicielskim lub ojcowskim. Ustalony urlop
+      można przesunąć na Twój wniosek z ważnych przyczyn albo z powodu szczególnych potrzeb pracodawcy,
+      gdy Twoja nieobecność poważnie zakłóciłaby pracę.
+    basis: [KP art. 163, KP art. 164, KP art. 182^1g, KP art. 182^3 § 3]
+    questions:
+      - Czy pracodawca może odmówić mi urlopu w wybranym terminie?
+      - Kto decyduje o terminie urlopu?
+      - Czy mogę przesunąć zaplanowany urlop?
+      - Szef nie zgadza się na mój urlop w sierpniu
+      - Czy firma może zmienić termin mojego urlopu?
+      - Jak działa plan urlopów?
+      - Przełożony odrzucił mój wniosek urlopowy
+      - Czy muszę brać urlop wtedy, kiedy każe kierownik?
+
+  - id: urlop-choroba
+    title: Choroba w czasie urlopu
+    scope: zwolnienie lekarskie tuż przed urlopem albo w jego trakcie
+    answer: >-
+      Dni choroby nie schodzą z urlopu. Jeśli rozchorujesz się przed urlopem, pracodawca musi przesunąć
+      go na później, a jeśli w trakcie, niewykorzystaną część dostaniesz w innym terminie. Potrzebne jest
+      zwolnienie lekarskie na te dni. Urlop nie wydłuża się sam, nowy termin trzeba uzgodnić.
+    basis: [KP art. 165, KP art. 166, NIEOBECNOSCI § 3]
+    questions:
+      - Zachorowałem na urlopie, co z niewykorzystanymi dniami?
+      - Czy L4 przerywa urlop wypoczynkowy?
+      - Mam zwolnienie lekarskie w trakcie urlopu
+      - Rozchorowałam się tuż przed urlopem, czy mogę go przełożyć?
+      - Czy odzyskam dni urlopu, jeśli byłem wtedy chory?
+      - Czy urlop wydłuży się o dni choroby?
+      - Złamałem nogę na wakacjach, czy urlop przepadnie?
+      - Co się dzieje z urlopem, gdy w jego trakcie pójdę na zwolnienie?
+
+  - id: urlop-ekwiwalent
+    title: Pieniądze za niewykorzystany urlop
+    scope: ekwiwalent za urlop przy zakończeniu umowy i czy można go dostać w trakcie zatrudnienia
+    answer: >-
+      Ekwiwalent za niewykorzystany urlop wypłaca się tylko wtedy, gdy umowa się kończy; w trakcie
+      zatrudnienia nie można zamienić urlopu na pieniądze. Dostajesz go w zwykłym terminie wypłaty, a
+      jeśli ten wypadł przed dniem zakończenia umowy, w ciągu 10 dni od jej zakończenia. Ekwiwalentu
+      może nie być, gdy od razu podpisujesz kolejną umowę z tą samą firmą i ustalicie, że urlop
+      wykorzystasz później.
+    basis: [KP art. 171, KP art. 152 § 2]
+    questions:
+      - Czy dostanę pieniądze za niewykorzystany urlop?
+      - Co to jest ekwiwalent za urlop?
+      - Kiedy wypłacą mi ekwiwalent po odejściu z firmy?
+      - Czy mogę sprzedać swój urlop pracodawcy?
+      - Zostało mi 8 dni urlopu, a umowa się kończy, czy mi za nie zapłacą?
+      - Czy w trakcie zatrudnienia można dostać pieniądze zamiast urlopu?
+      - Ile dni po zakończeniu umowy wypłaca się ekwiwalent?
+      - Jak rozliczą ze mną niewybrany urlop, gdy odejdę?
+
+  - id: urlop-w-wypowiedzeniu
+    title: Urlop w okresie wypowiedzenia
+    scope: czy na wypowiedzeniu trzeba wykorzystać urlop i czy pracodawca może na niego wysłać
+    answer: >-
+      W okresie wypowiedzenia pracodawca może wysłać Cię na urlop i musisz go wtedy wykorzystać. Dotyczy
+      to całego zaległego urlopu oraz tej części bieżącego, która przypada na okres przepracowany w tym
+      roku. Za dni, których nie wykorzystasz do końca umowy, dostaniesz ekwiwalent.
+    basis: [KP art. 167^1, KP art. 155^1 § 1, KP art. 171 § 1]
+    questions:
+      - Czy muszę wykorzystać urlop na wypowiedzeniu?
+      - Pracodawca wysyła mnie na urlop w okresie wypowiedzenia
+      - Złożyłem wypowiedzenie, co z moim urlopem?
+      - Czy mogę wziąć urlop w czasie wypowiedzenia?
+      - Czy szef może kazać mi wybrać urlop przed odejściem?
+      - Ile urlopu mogę wykorzystać w okresie wypowiedzenia?
+      - Mam miesiąc wypowiedzenia i 12 dni urlopu, czy muszę je wybrać?
+      - Czy przymusowy urlop na wypowiedzeniu jest zgodny z prawem?
+
+  - id: urlop-bezplatny
+    title: Urlop bezpłatny
+    scope: dłuższe wolne bez pensji, na własny wniosek i za zgodą pracodawcy
+    answer: >-
+      Urlop bezpłatny dostajesz na swój pisemny lub elektroniczny wniosek, ale pracodawca może odmówić.
+      Przepisy nie określają jego maksymalnej długości. W tym czasie nie ma wynagrodzenia ani zasiłku
+      chorobowego, a okres urlopu nie liczy się do stażu pracy. Przy urlopie dłuższym niż 3 miesiące
+      możecie ustalić, że firma odwoła Cię z ważnych przyczyn.
+    basis: [KP art. 174, ZASILKOWA art. 12 ust. 2, KP art. 80]
+    questions:
+      - Jak dostać urlop bezpłatny?
+      - Czy pracodawca musi zgodzić się na urlop bezpłatny?
+      - Chcę wyjechać na pół roku i potem wrócić do tej samej pracy
+      - Czy bezpłatne wolne wlicza się do stażu?
+      - Na jak długo można wziąć urlop bezpłatny?
+      - Czy na urlopie bezpłatnym dostanę chorobowe?
+      - Skończył mi się urlop, czy mogę wziąć wolne bez wynagrodzenia?
+      - Czy firma może ściągnąć mnie z urlopu bezpłatnego?
+
+  - id: urlop-opiekunczy
+    title: Urlop opiekuńczy (5 dni bez wynagrodzenia)
+    scope: opieka nad rodzicem, dzieckiem, małżonkiem lub domownikiem z poważnych względów medycznych; to nie zasiłek opiekuńczy
+    answer: >-
+      Masz 5 dni urlopu opiekuńczego w roku, gdy Twoje dziecko, rodzic, małżonek albo osoba mieszkająca
+      z Tobą wymaga opieki lub wsparcia z poważnych względów medycznych. Wniosek złóż najpóźniej dzień
+      wcześniej i podaj w nim, kim się opiekujesz i dlaczego. Za ten czas nie ma wynagrodzenia, ale
+      urlop liczy się do stażu pracy.
+    basis: [KP art. 173^1, KP art. 173^2, KP art. 80]
+    questions:
+      - Ile dni urlopu opiekuńczego mam w roku?
+      - Czy urlop opiekuńczy jest płatny?
+      - Muszę zająć się ciężko chorą mamą, czy jest na to osobny urlop?
+      - Na kogo można wziąć urlop opiekuńczy?
+      - Mąż wraca ze szpitala po operacji i potrzebuje wsparcia
+      - Jak złożyć wniosek o pięć dni na opiekę nad rodzicem?
+      - Czy urlop opiekuńczy wlicza się do stażu?
+      - Czy mogę wziąć urlop opiekuńczy na partnera, z którym mieszkam?
+
+  - id: sila-wyzsza
+    title: Zwolnienie z powodu siły wyższej (2 dni, połowa pensji)
+    scope: nagła sprawa rodzinna z powodu choroby lub wypadku, gdy trzeba natychmiast być na miejscu
+    answer: >-
+      Masz w roku 2 dni albo 16 godzin zwolnienia (na część etatu godzin jest proporcjonalnie mniej) na
+      pilne sprawy rodzinne spowodowane chorobą lub wypadkiem, gdy musisz natychmiast być na miejscu.
+      Wystarczy wniosek złożony najpóźniej w dniu zwolnienia i pracodawca musi go uwzględnić. Za ten
+      czas dostajesz połowę wynagrodzenia. Pierwszy wniosek w roku przesądza, czy liczysz dni, czy
+      godziny.
+    basis: [KP art. 148^1]
+    questions:
+      - Co to jest zwolnienie z powodu siły wyższej?
+      - Ile dni wolnego przysługuje na nagły wypadek w rodzinie?
+      - Czy za zwolnienie z powodu siły wyższej dostanę wynagrodzenie?
+      - Dziecko miało wypadek w szkole, muszę natychmiast wyjść z pracy
+      - Nagłe zachorowanie w rodzinie, czy mogę od razu wyjść?
+      - Kiedy złożyć wniosek o wolne z powodu siły wyższej?
+      - Czy siłę wyższą można wziąć na godziny?
+      - Czy pracodawca może odmówić zwolnienia z powodu siły wyższej?
+
+  - id: dni-na-dziecko
+    title: Dwa płatne dni na dziecko do 14 lat
+    scope: zwolnienie z art. 188 dla rodzica, bez podawania powodu; to nie zwolnienie lekarskie na dziecko
+    answer: >-
+      Jeśli wychowujesz dziecko w wieku do 14 lat, masz w roku 2 dni albo 16 godzin zwolnienia z pełnym
+      wynagrodzeniem (na część etatu godzin jest proporcjonalnie mniej). Nie musisz podawać powodu, a
+      większa liczba dzieci nie zwiększa puli. Gdy oboje rodzice pracują na umowie o pracę, korzysta z
+      niej jedno z nich. W pierwszym wniosku w roku wybierasz, czy liczysz dni, czy godziny.
+    basis: [KP art. 188, KP art. 189^1]
+    questions:
+      - Ile dni opieki na dziecko przysługuje w roku?
+      - Czy mam płatne wolne na zdrowe dziecko?
+      - Do jakiego wieku dziecka należą się dwa dni opieki?
+      - Czy oboje rodzice mogą wziąć dni na dziecko?
+      - Czy dwa dni opieki na dziecko można wybrać na godziny?
+      - Mam trójkę dzieci, czy dostanę więcej dni opieki?
+      - Co to jest opieka z artykułu 188?
+      - Chcę wziąć wolne na występ dziecka w przedszkolu
+
+  - id: wolne-slub
+    title: Wolne na ślub (własny lub dziecka)
+    scope: zwolnienie okolicznościowe z powodu ślubu
+    answer: >-
+      Na własny ślub masz 2 dni wolnego, a na ślub swojego dziecka 1 dzień. To zwolnienie
+      okolicznościowe jest płatne i nie zmniejsza urlopu wypoczynkowego.
+    basis: [NIEOBECNOSCI § 15, NIEOBECNOSCI § 16 ust. 1]
+    questions:
+      - Ile dni wolnego przysługuje na ślub?
+      - Biorę ślub, czy dostanę dodatkowe wolne?
+      - Czy na ślub córki mam dzień wolny?
+      - Urlop okolicznościowy z okazji ślubu
+      - Czy za wolne na własny ślub mi zapłacą?
+      - Czy dni na ślub odejmą mi z urlopu?
+      - Syn się żeni, jakie wolne mi przysługuje?
+      - Żenię się w przyszłym miesiącu, ile mam wolnego?
+
+  - id: wolne-pogrzeb
+    title: Wolne na pogrzeb bliskiej osoby
+    scope: zwolnienie okolicznościowe po śmierci w rodzinie; na kogo 2 dni, na kogo 1 dzień
+    answer: >-
+      2 dni płatnego wolnego masz w razie śmierci i pogrzebu małżonka, dziecka, rodzica, ojczyma lub
+      macochy. 1 dzień przysługuje po śmierci brata, siostry, teścia, teściowej, babci, dziadka oraz
+      osoby na Twoim utrzymaniu lub pod Twoją bezpośrednią opieką. Na pogrzeb dalszej rodziny przepis
+      nie daje osobnego zwolnienia.
+    basis: [NIEOBECNOSCI § 15, NIEOBECNOSCI § 16 ust. 1]
+    questions:
+      - Ile dni wolnego przysługuje na pogrzeb?
+      - Zmarła moja babcia, czy mam wolne?
+      - Czy na pogrzeb teścia dostanę dzień wolny?
+      - Umarł mi tata, ile dni mogę nie przychodzić do pracy?
+      - Urlop okolicznościowy po śmierci bliskiej osoby
+      - Czy wolne na pogrzeb jest płatne?
+      - Czy na pogrzeb wujka lub cioci należy się wolne?
+      - Śmierć w rodzinie, jakie wolne dostanę?
+
+  - id: wolne-narodziny
+    title: Dwa dni z okazji narodzin dziecka
+    scope: zwolnienie okolicznościowe zaraz po urodzeniu się dziecka; to nie urlop ojcowski
+    answer: >-
+      Gdy urodzi Ci się dziecko, masz 2 dni płatnego zwolnienia okolicznościowego. Nie zmniejszają one
+      urlopu wypoczynkowego ani urlopu ojcowskiego, który można wziąć osobno.
+    basis: [NIEOBECNOSCI § 15, NIEOBECNOSCI § 16 ust. 1, KP art. 182^3]
+    questions:
+      - Urodziło mi się dziecko, ile dni wolnego dostanę?
+      - Czy przysługuje mi wolne w dniu porodu żony?
+      - Dwa dni wolnego na narodziny dziecka
+      - Zwolnienie okolicznościowe po urodzeniu dziecka
+      - Czy wolne z okazji narodzin jest płatne?
+      - Zostałem ojcem, czy mam jakieś dni od razu po porodzie?
+      - Partnerka jedzie rodzić, czy dostanę wolne?
+      - Czy dwa dni po narodzinach to to samo co urlop ojcowski?
+
+  - id: wolne-szukanie-pracy
+    title: Wolne na szukanie nowej pracy
+    scope: płatne dni w okresie wypowiedzenia złożonego przez pracodawcę
+    answer: >-
+      Jeśli umowę wypowiedział pracodawca, w okresie wypowiedzenia masz płatne dni na szukanie pracy:
+      2 dni robocze przy wypowiedzeniu dwutygodniowym lub miesięcznym, a 3 dni robocze przy
+      trzymiesięcznym. Te dni nie przysługują, gdy umowę wypowiadasz Ty albo rozstajecie się za
+      porozumieniem stron.
+    basis: [KP art. 37]
+    questions:
+      - Ile dni wolnego mam na szukanie pracy?
+      - Dostałem wypowiedzenie, czy mogę wyjść na rozmowę o pracę w innej firmie?
+      - Czy przysługuje mi płatne wolne na poszukiwanie pracy?
+      - Sam złożyłem wypowiedzenie, czy mam dni na szukanie pracy?
+      - Dni na poszukiwanie nowego zatrudnienia przy trzymiesięcznym wypowiedzeniu
+      - Zwolnili mnie, czy należą mi się dni na szukanie nowej pracy?
+      - Czy za dni na szukanie pracy dostanę wynagrodzenie?
+      - Kiedy mogę skorzystać ze zwolnienia na poszukiwanie pracy?
+
+  - id: krwiodawstwo
+    title: Wolne dla krwiodawców
+    scope: zwolnienie od pracy za oddanie krwi
+    answer: >-
+      Honorowy dawca ma wolne w dniu oddania krwi i w dniu następnym, a także na czas okresowych badań,
+      których nie da się zrobić poza pracą. Za ten czas zachowujesz wynagrodzenie. Prawo do wolnego
+      potwierdza zaświadczenie z centrum krwiodawstwa.
+    basis: [KREW art. 9, NIEOBECNOSCI § 12, NIEOBECNOSCI § 16 ust. 1]
+    questions:
+      - Czy za oddanie krwi mam dzień wolny?
+      - Ile dni wolnego dostaje honorowy krwiodawca?
+      - Oddaję krew w środę, kiedy mam wolne?
+      - Czy wolne za oddanie krwi jest płatne?
+      - Jaki dokument przynieść po oddaniu krwi?
+      - Czy dzień po oddaniu krwi też jest wolny?
+      - Jestem dawcą krwi, jakie mam uprawnienia w pracy?
+      - Wolne na badania okresowe dla krwiodawców
+
+  - id: nieobecnosc-zgloszenie
+    title: Zgłoszenie i usprawiedliwienie nieobecności
+    scope: kogo, jak i do kiedy zawiadomić, że nie będzie się w pracy, i czym to usprawiedliwić
+    answer: >-
+      Jeśli wiesz wcześniej, że Cię nie będzie, uprzedź pracodawcę. Przy nagłej przeszkodzie zawiadom go
+      od razu, najpóźniej drugiego dnia nieobecności: osobiście, przez inną osobę, telefonicznie, innym
+      środkiem łączności albo pocztą, chyba że firma ustaliła własny sposób. Podaj powód i przewidywany
+      czas. Nieobecność usprawiedliwia na przykład zwolnienie lekarskie albo wezwanie z sądu lub urzędu.
+    basis: [NIEOBECNOSCI § 2, NIEOBECNOSCI § 3]
+    questions:
+      - Jak zgłosić nieobecność w pracy?
+      - Nie przyjdę dziś do pracy, kogo i kiedy zawiadomić?
+      - Ile mam czasu na poinformowanie pracodawcy o nieobecności?
+      - Czy mogę zgłosić nieobecność telefonicznie?
+      - Co usprawiedliwia nieobecność w pracy?
+      - Zapomniałem zadzwonić, że mnie nie będzie
+      - Czy ktoś inny może zgłosić moją nieobecność?
+      - Jaki dokument usprawiedliwia nieobecność?
+
+  - id: niepelnosprawnosc
+    title: Uprawnienia przy orzeczeniu o niepełnosprawności
+    scope: krótszy czas pracy, dodatkowe 10 dni urlopu, dodatkowa przerwa, noce i nadgodziny
+    answer: >-
+      Te uprawnienia masz od dnia, w którym pokażesz pracodawcy orzeczenie. Przy znacznym lub
+      umiarkowanym stopniu pracujesz najwyżej 7 godzin dziennie i 35 tygodniowo oraz masz 10 dodatkowych
+      dni urlopu w roku; prawo do pierwszych nabywasz po roku pracy od zaliczenia do tego stopnia. Przy
+      każdym stopniu masz dodatkową płatną przerwę 15 minut i nie pracujesz w nocy ani w nadgodzinach.
+      Limity czasu pracy nie obowiązują przy pilnowaniu albo gdy na Twój wniosek zgodzi się na to
+      lekarz.
+    basis: [REHABILITACJA art. 15, REHABILITACJA art. 16, REHABILITACJA art. 17, REHABILITACJA art. 19, REHABILITACJA art. 2a ust. 1, REHABILITACJA art. 20c]
+    questions:
+      - Mam orzeczenie o niepełnosprawności, ile godzin mogę pracować?
+      - Dodatkowy urlop dla osoby z niepełnosprawnością
+      - Czy z umiarkowanym stopniem mam więcej urlopu?
+      - Jakie uprawnienia w pracy daje orzeczenie o niepełnosprawności?
+      - Kiedy nabywam prawo do 10 dodatkowych dni urlopu?
+      - Czy z orzeczeniem mogę pracować w nocy?
+      - Dodatkowa przerwa dla pracownika z niepełnosprawnością
+      - Czas pracy przy znacznym stopniu niepełnosprawności

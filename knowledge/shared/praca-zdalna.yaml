@@ -1,0 +1,100 @@
+category: Praca zdalna
+entries:
+  - id: praca-zdalna-zasady
+    title: Jak przejść na pracę zdalną
+    scope: uzgodnienie stałej lub częściowej pracy zdalnej, regulamin, polecenie pracodawcy
+    answer: >-
+      Praca zdalna, stała lub częściowa, wymaga uzgodnienia z pracodawcą: przy podpisywaniu umowy albo
+      później, na wniosek Twój lub firmy. Miejsce wskazujesz Ty, ale każde trzeba uzgodnić z firmą.
+      Pracodawca może odmówić, ale na przykład kobiecie w ciąży lub rodzicowi dziecka do 4 lat tylko
+      wtedy, gdy nie pozwala na to organizacja lub rodzaj pracy. Szczegóły są w regulaminie lub
+      porozumieniu. Bez uzgodnienia firma może nakazać pracę zdalną tylko wyjątkowo, na przykład w
+      stanie epidemii.
+    basis: [KP art. 67^18, KP art. 67^19, KP art. 67^20]
+    questions:
+      - Jak uzgodnić z pracodawcą pracę zdalną?
+      - Czy mogę na stałe pracować z domu?
+      - Czy pracodawca musi zgodzić się na pracę zdalną?
+      - Gdzie są zapisane zasady pracy zdalnej?
+      - Czy firma może nakazać mi pracę z domu?
+      - Wniosek o pracę zdalną dwa dni w tygodniu
+      - Czy da się pracować zdalnie z innego miasta?
+      - Od czego zależy zgoda na home office?
+
+  - id: praca-zdalna-okazjonalna
+    title: Okazjonalna praca zdalna (24 dni w roku)
+    scope: pojedyncze dni pracy z domu na wniosek
+    answer: >-
+      Możesz wnioskować o okazjonalną pracę zdalną, najwyżej 24 dni w roku kalendarzowym. Pracodawca może
+      odmówić. Za te dni nie ma ryczałtu ani zwrotu kosztów, bo przepisy o kosztach pracy zdalnej ich nie
+      obejmują.
+    basis: [KP art. 67^33]
+    questions:
+      - Ile dni okazjonalnej pracy zdalnej mam w roku?
+      - Czy mogę jutro wyjątkowo popracować z domu?
+      - Co to jest okazjonalna praca zdalna?
+      - Czy za okazjonalną pracę zdalną dostanę zwrot kosztów?
+      - 24 dni pracy z domu, jak z nich skorzystać?
+      - Czy szef może odmówić jednego dnia pracy zdalnej?
+      - Czekam w domu na hydraulika, czy mogę tego dnia pracować zdalnie?
+      - Jak złożyć wniosek o pojedynczy dzień pracy zdalnej?
+
+  - id: praca-zdalna-prawo
+    title: Komu pracodawca nie może odmówić pracy zdalnej
+    scope: ciąża, dziecko do 4 lat, opieka nad bliskim z niepełnosprawnością
+    answer: >-
+      Pracodawca musi uwzględnić wniosek o pracę zdalną kobiety w ciąży, rodzica dziecka do 4 lat,
+      rodzica dziecka z niepełnosprawnością oraz opiekuna bliskiego lub domownika, który ma orzeczenie o
+      niepełnosprawności (wydaje się je do 16. roku życia) albo o znacznym stopniu niepełnosprawności.
+      Może odmówić tylko wtedy, gdy nie pozwala na to organizacja lub rodzaj pracy, i musi podać
+      przyczynę w ciągu 7 dni roboczych.
+    basis: [KP art. 67^19 § 6-7, KP art. 142^1 § 1, REHABILITACJA art. 1]
+    questions:
+      - Kto ma pierwszeństwo do pracy zdalnej?
+      - Jestem w ciąży, czy muszą mi pozwolić pracować z domu?
+      - Mam dwuletnie dziecko, czy pracodawca może odmówić mi pracy zdalnej?
+      - Opiekuję się niepełnosprawnym rodzicem i chcę pracować zdalnie
+      - Komu firma nie może odmówić pracy z domu?
+      - W jakim terminie pracodawca musi uzasadnić odmowę pracy zdalnej?
+      - Praca zdalna dla rodzica małego dziecka
+      - Czy pracodawca może odmówić pracy zdalnej kobiecie w ciąży?
+
+  - id: praca-zdalna-koszty
+    title: Sprzęt i koszty pracy zdalnej
+    scope: laptop, prąd, internet, ryczałt, ekwiwalent, podatek
+    answer: >-
+      Przy uzgodnionej pracy zdalnej pracodawca zapewnia sprzęt, materiały i serwis oraz pokrywa koszty
+      prądu i internetu potrzebnych do pracy. Zamiast rozliczać rachunki, może wypłacać ryczałt, którego
+      wysokość odpowiada przewidywanym kosztom. Jeśli za zgodą firmy używasz własnego sprzętu, dostajesz
+      ekwiwalent. Od tych pieniędzy nie ma podatku dochodowego. Zasady te nie obejmują okazjonalnej pracy
+      zdalnej.
+    basis: [KP art. 67^24, KP art. 67^25, KP art. 67^33 § 2]
+    questions:
+      - Czy dostanę zwrot za prąd przy pracy zdalnej?
+      - Kto płaci za internet przy pracy z domu?
+      - Czy firma musi dać mi laptop do pracy zdalnej?
+      - Co to jest ryczałt za pracę zdalną?
+      - Pracuję z domu na własnym komputerze, czy należą mi się pieniądze?
+      - Czy od ryczałtu za pracę zdalną płacę podatek?
+      - Ile wynosi ekwiwalent za pracę zdalną?
+      - Zepsuł mi się służbowy sprzęt w domu, kto go naprawi?
+
+  - id: praca-zdalna-rezygnacja
+    title: Powrót z pracy zdalnej do biura
+    scope: kto i jak może zakończyć uzgodnioną pracę zdalną, termin 30 dni
+    answer: >-
+      Jeśli pracę zdalną uzgodniono w trakcie zatrudnienia, zarówno Ty, jak i pracodawca możecie złożyć
+      wiążący wniosek o powrót do poprzednich warunków. Termin ustalacie wspólnie, najdalej 30 dni od
+      wniosku; bez porozumienia powrót następuje po 30 dniach. Pracodawca nie może tak cofnąć pracy
+      zdalnej osobom, którym nie wolno mu jej odmówić, chyba że nie pozwala na nią organizacja lub rodzaj
+      pracy. Rezygnacja z pracy zdalnej nie może być powodem wypowiedzenia.
+    basis: [KP art. 67^22, KP art. 67^23]
+    questions:
+      - Chcę wrócić z pracy zdalnej do biura
+      - Czy pracodawca może cofnąć zgodę na pracę zdalną?
+      - Firma każe mi wrócić do biura, czy może?
+      - W jakim terminie kończy się praca zdalna po wniosku?
+      - Jak zrezygnować z pracy zdalnej?
+      - Czy mogą mnie zwolnić za rezygnację z pracy zdalnej?
+      - Odwołanie z home office
+      - Ile mam czasu na powrót do pracy stacjonarnej?

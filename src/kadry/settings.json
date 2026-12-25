@@ -1,0 +1,117 @@
+{
+ "bm25": {
+  "parameters": {
+   "k1": 1.2,
+   "b": 0.75,
+   "stem": 4
+  },
+  "policy": {
+   "answer_at": 0.336,
+   "lead": 0.136,
+   "ask_at": 0.157
+  }
+ },
+ "ngrams": {
+  "parameters": {
+   "shortest": 3,
+   "longest": 4
+  },
+  "policy": {
+   "answer_at": 0.404,
+   "lead": 0.16,
+   "ask_at": 0.229
+  }
+ },
+ "classifier": {
+  "parameters": {
+   "penalty": 0.03,
+   "shortest": 3,
+   "longest": 4
+  },
+  "policy": {
+   "answer_at": 0.405,
+   "lead": 0.321,
+   "ask_at": 0.059
+  }
+ },
+ "e5-small": {
+  "parameters": {},
+  "policy": {
+   "answer_at": 0.901,
+   "lead": 0.021,
+   "ask_at": 0.877
+  }
+ },
+ "mmlw-e5-small": {
+  "parameters": {},
+  "policy": {
+   "answer_at": 0.821,
+   "lead": 0.039,
+   "ask_at": 0.788
+  }
+ },
+ "mmlw-roberta-base": {
+  "parameters": {},
+  "policy": {
+   "answer_at": 0.85,
+   "lead": 0.034,
+   "ask_at": 0.789
+  }
+ },
+ "minilm": {
+  "parameters": {},
+  "policy": {
+   "answer_at": 0.689,
+   "lead": 0.107,
+   "ask_at": 0.547
+  }
+ },
+ "e5-small+ngrams": {
+  "parameters": {
+   "weight": 0.8,
+   "shortest": 3,
+   "longest": 4
+  },
+  "policy": {
+   "answer_at": 0.74,
+   "lead": 0.045,
+   "ask_at": 0.74
+  }
+ },
+ "mmlw-e5-small+ngrams": {
+  "parameters": {
+   "weight": 0.7,
+   "shortest": 3,
+   "longest": 4
+  },
+  "policy": {
+   "answer_at": 0.664,
+   "lead": 0.073,
+   "ask_at": 0.613
+  }
+ },
+ "mmlw-roberta-base+ngrams": {
+  "parameters": {
+   "weight": 0.8,
+   "shortest": 3,
+   "longest": 4
+  },
+  "policy": {
+   "answer_at": 0.727,
+   "lead": 0.045,
+   "ask_at": 0.658
+  }
+ },
+ "minilm+ngrams": {
+  "parameters": {
+   "weight": 0.5,
+   "shortest": 3,
+   "longest": 4
+  },
+  "policy": {
+   "answer_at": 0.552,
+   "lead": 0.013,
+   "ask_at": 0.39
+  }
+ }
+}
